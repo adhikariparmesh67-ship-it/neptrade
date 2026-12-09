@@ -1045,3 +1045,31 @@ input {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* NepTrade Custom Navbar Logo */
+.brand {
+  font-size: 0 !important;
+  gap: 0 !important;
+}
+
+.brand-mark {
+  display: none !important;
+}
+
+.brand::before {
+  content: "";
+  display: block;
+  width: 125px;
+  height: 76px;
+  background-image: url("/logo.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+@media (max-width: 700px) {
+  .brand::before {
+    width: 105px;
+    height: 64px;
+  }
+}

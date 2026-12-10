@@ -831,7 +831,7 @@ export default function App() {
 
   const navigateTo = (targetPage) => {
     setPage(targetPage);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: "auto" });
   };
 
   const activeCourse =
@@ -847,7 +847,7 @@ export default function App() {
     setSelectedCourseId(matchedCourse.id);
     setLessonIdx(boundedIdx);
     setPage("lesson");
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: "auto" });
   };
 
   const goNextLesson = () => {

@@ -53,7 +53,6 @@ function NepTradeLogo({ tagline }) {
     </span>
   );
 }
-
 const COURSES = [
   {
     id: "ipo-basics",
@@ -76,28 +75,12 @@ const COURSES = [
           ne: "आईपीओ कसरी भर्ने? (चरणबद्ध तरिका)"
         },
         body: {
-          en: "First ensure your DEMAT account is active and linked with a bank that provides CRN for IPO applications. Log in to MeroShare, open 'My ASBA', choose the open IPO, select your bank, enter CRN, specify kitta (usually starting at 10), enter your PIN, and submit.",
-          ne: "पहिले आफ्नो डिम्याट खाता सक्रिय छ कि छैन र आईपीओका लागि CRN नम्बर दिने बैंक जोडिएको छ कि छैन हेर्नुहोस्। त्यसपछि मेरोसेयरमा लगइन गरी 'My ASBA' मा जानुहोस्, खुलेको आईपीओ छान्नुहोस्, बैंक र CRN नम्बर राख्नुहोस्, कित्ता (सामान्यतया १० कित्ताबाट) लेख्नुहोस्, PIN राखेर आवेदन बुझाउनुहोस्।"
+          en: "Before applying for an IPO in Nepal, you must complete three basic requirements: first, open a bank account; second, open a DEMAT account through a licensed DP (Depository Participant) or bank and get MeroShare login credentials; and third, visit your bank branch (or apply online if supported) to get a C-ASBA Registration Number (CRN). Once everything is ready, follow these steps when an IPO opens:\n1. Open the MeroShare website or mobile app and log in using your DP, Username, and Password.\n2. From the left menu, click on 'My ASBA'.\n3. Inside 'Current Issue', find the company whose IPO is open for the general public and click the 'Apply' button.\n4. Select your bank account from the dropdown list, enter the number of kitta you want to apply for (usually minimum 10 kitta), enter your CRN number, and tick the declaration box.\n5. Finally, enter your 4-digit Transaction PIN and click 'Apply' to submit your application.",
+          ne: "नेपालमा आईपीओ भर्नको लागि सबैभन्दा पहिले तीनवटा आधारभूत तयारी पूरा गर्नुपर्छ: पहिलो, कुनै पनि वाणिज्य वा विकास बैंकमा बचत खाता खोल्ने; दोस्रो, बैंक वा ब्रोकर (DP) मार्फत डिम्याट (DEMAT) खाता खोलेर मेरोसेयर (MeroShare) को लगइन आईडी र पासवर्ड लिने; र तेस्रो, आफ्नो बैंकमा गएर C-ASBA फारम भरी CRN (C-ASBA Registration Number) लिने। यी सबै तयार भएपछि आईपीओ खुलेको बेला तलका चरणहरू पालना गर्नुहोस्:\n१. मोबाइल वा कम्प्युटरमा MeroShare एप वा वेबसाइट खोल्नुहोस् र आफ्नो DP, युजरनेम र पासवर्ड हालेर लगइन गर्नुहोस्।\n२. बायाँपट्टि रहेको मेनुमा 'My ASBA' मा क्लिक गर्नुहोस्।\n३. 'Current Issue' भित्र हाल सर्वसाधारणका लागि खुलेको कम्पनीको नाम देखिनेछ, त्यसको छेउमा रहेको 'Apply' बटन थिच्नुहोस्।\n४. अब आफ्नो बैंक छान्नुहोस्, कति कित्ता (Kitta) भर्ने हो त्यो संख्या लेख्नुहोस् (सामान्यतया न्यूनतम १० कित्ता भर्नुपर्छ), आफ्नो CRN नम्बर राख्नुहोस् र तलको सर्त मञ्जुरी बक्समा टिक लगाउनुहोस्।\n५. अन्त्यमा आफ्नो ४ अंकको Transaction PIN हालेर 'Apply' थिच्नुहोस्। यति गरेपछि तपाईंको आईपीओ आवेदन सफल हुन्छ।"
         },
         example: {
-          en: "For a Rs. 100 face-value IPO, applying for 10 kitta requires Rs. 1,000 blocked in your chosen bank account—not spent unless allotted.",
-          ne: "रु. १०० अंकित मूल्यको आईपीओमा १० कित्ता भर्दा रोजेको बैंक खातामा रु. १,००० रोक्का हुन्छ; सेयर नपरेमा रकम खर्च हुँदैन।"
-        },
-        quiz: {
-          q: {
-            en: "Where do you submit an online IPO application in Nepal?",
-            ne: "नेपालमा अनलाइन आईपीओ आवेदन कहाँबाट बुझाइन्छ?"
-          },
-          options: [
-            "MeroShare (My ASBA) using bank CRN & PIN",
-            "Directly on the stock chart page",
-            "Through a tax office form"
-          ],
-          answer: 0,
-          explain: {
-            en: "Applicants use MeroShare's My ASBA section with their bank account, CRN, and transaction PIN.",
-            ne: "मेरोसेयरको My ASBA मा बैंक खाता, CRN नम्बर र PIN प्रयोग गरी आईपीओ आवेदन बुझाइन्छ।"
-          }
+          en: "Suppose ABC Hydropower opens an IPO at a face value of Rs. 100 per share. If you apply for 10 kitta, you need at least Rs. 1,000 in your bank account. When you submit the application, the bank temporarily blocks (freezes) Rs. 1,000 in your account. You cannot withdraw or spend that Rs. 1,000 until the allotment result is published. (Note: Some banks also charge a small C-ASBA fee of Rs. 0 to Rs. 5 per application).",
+          ne: "मानौँ कुनै 'एबीसी हाइड्रोपावर' कम्पनीले प्रतिसेयर रु. १०० अंकित मूल्यमा आईपीओ निष्कासन गर्‍यो। यदि तपाईंले १० कित्ताका लागि आवेदन दिनुभयो भने तपाईंको बैंक खातामा कम्तीमा रु. १,००० ब्यालेन्स हुनुपर्छ। आवेदन बुझाउने बित्तिकै बैंकले तपाईंको खाताबाट रु. १,००० रोक्का (Block) गर्छ। बाँडफाँटको नतिजा नआउन्जेल त्यो रु. १,००० झिक्न वा खर्च गर्न मिल्दैन। (नोट: बैंक अनुसार प्रतिआवेदन रु. ० देखि रु. ५ सम्म C-ASBA शुल्क लाग्न सक्छ)।"
         }
       },
       {
@@ -106,28 +89,12 @@ const COURSES = [
           ne: "आवेदन दिएपछि के हुन्छ? (रकम रोक्का र बाँडफाँट)"
         },
         body: {
-          en: "After submitting, keep your application receipt/screenshot. When the issue closes, allotment takes place. In oversubscribed general IPOs, 10-kitta shares are usually distributed by lottery. Unallotted money is released back into your bank balance.",
-          ne: "आवेदन दिएपछि विवरण सुरक्षित राख्नुहोस्। निष्कासन बन्द भएपछि बाँडफाँट हुन्छ। मागभन्दा बढी आवेदन परेमा सामान्यतया १० कित्ताका दरले गोलाप्रथाबाट बाँडफाँट हुन्छ र नपरेको रकम बैंक खातामै फुकुवा हुन्छ।"
+          en: "Right after you click Apply, go to 'Application Report' inside My ASBA to confirm that your status says 'Unverified' or 'Verified'. Within 1–2 working days, your bank verifies the balance and blocks the application amount. Once the IPO closing date passes, the issue manager (Merchant Bank) collects all valid applications and conducts the allotment—usually within 7 to 15 days. Because demand in Nepal is usually much higher than the available shares (oversubscription), shares are distributed via a transparent computer lottery system where lucky winners receive 10 kitta each. If you are allotted shares, the blocked money is permanently deducted from your bank. If you are not allotted, the bank automatically unblocks (releases) your money back into your usable balance.",
+          ne: "आवेदन बुझाएपछि तुरुन्तै My ASBA भित्रको 'Application Report' मा गएर आफ्नो स्टाटस 'Unverified' वा 'Verified' देखिएको छ कि छैन पक्का गर्नुहोस्। १-२ कार्यदिनभित्र बैंकले खाताको रकम जाँच गरी रुजु (Verify) गर्छ। आईपीओ भर्ने म्याद सकिएपछि बिक्री प्रबन्धक (Issue Manager) ले सबै योग्य आवेदन संकलन गर्छ र सामान्यतया ७ देखि १५ दिनभित्र बाँडफाँट (Allotment) गर्छ। नेपालमा निष्कासन हुने सेयरभन्दा आवेदन धेरै पर्ने (Oversubscription) भएकाले कम्प्युटर गोलाप्रथा (Lottery) प्रणालीबाट भाग्यमानी आवेदकलाई १०-१० कित्ताका दरले सेयर बाँडिन्छ। सेयर परेमा रोक्का भएको रकम बैंकबाट काटिन्छ, र नपरेमा रोक्का रकम स्वतः फुकुवा (Release) भएर फेरि चलाउन मिल्ने हुन्छ।"
         },
         example: {
-          en: "If 18 lakh people apply for 2.2 lakh shares, roughly 22,000 applicants receive 10 shares each, and the rest get their blocked amount freed.",
-          ne: "२.२ लाख कित्ताका लागि १८ लाख आवेदन परे करिब २२ हजार आवेदकलाई १०-१० कित्ता पर्छ र अरूको रोक्का रकम फुकुवा हुन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What happens to blocked money if your IPO is not allotted?",
-            ne: "आईपीओ नपरेमा रोक्का भएको रकम के हुन्छ?"
-          },
-          options: [
-            "It is released back in your bank account",
-            "It is permanently lost",
-            "It turns into loan debt"
-          ],
-          answer: 0,
-          explain: {
-            en: "Unallotted application funds are released in your bank account after allotment.",
-            ne: "आईपीओ नपरेमा बाँडफाँटपछि बैंक खातामा रोक्का रहेको रकम फुकुवा हुन्छ।"
-          }
+          en: "Imagine a company issues 2,20,000 shares (which equals 22,000 lots of 10 kitta) to the general public, and 18,00,000 people apply. Through the lottery system, 22,000 applicants will get 10 kitta each (Rs. 1,000 deducted), while the remaining 17,78,000 applicants will get 0 kitta and their blocked Rs. 1,000 will be released back into their bank accounts within 1–2 days of allotment.",
+          ne: "कल्पना गर्नुहोस्, एउटा कम्पनीले सर्वसाधारणका लागि २,२०,००० कित्ता (अर्थात् १० कित्ताका दरले २२,००० जनालाई पुग्ने) सेयर निष्कासन गर्‍यो, तर १८,००,००० जनाले आवेदन दिए। यस्तो अवस्थामा गोलाप्रथाबाट २२,००० जना भाग्यमानी आवेदकले १०-१० कित्ता सेयर पाउँछन् (र उनीहरूको रु. १,००० काटिन्छ), भने बाँकी १७,७८,००० जनालाई सेयर पर्दैन र बाँडफाँट भएको १-२ दिनभित्रै उनीहरूको रोक्का रहेको रु. १,००० खातामै फुकुवा हुन्छ।"
         }
       },
       {
@@ -136,24 +103,12 @@ const COURSES = [
           ne: "नतिजा हेर्ने र डिम्याटमा सेयर आउने प्रक्रिया"
         },
         body: {
-          en: "Once allotted, check result status on MeroShare ('Application Report'). After allotment and listing formalities, credited shares appear in your DEMAT / Portfolio section.",
-          ne: "बाँडफाँट भएपछि मेरोसेयरको 'Application Report' मा नतिजा हेर्न सकिन्छ। प्रक्रिया पूरा भएपछि सेयर डिम्याट/पोर्टफोलियोमा देखिन्छ।"
+          en: "Once the allotment is completed, you can check whether you won shares through three official ways: inside MeroShare ('My ASBA' → 'Application Report' → click 'Report' next to the company), on the official CDSC website (iporesult.cdsc.com.np) by entering your 16-digit BOID number, or on the Issue Manager's website. Winning the IPO does not mean you can sell it the very next minute. First, the company registers the shares with CDSC and lists them on NEPSE. Once that legal process finishes (usually 1 to 3 weeks after allotment), the allotted kitta will appear inside 'My Portfolio' and 'My Shares' in your MeroShare account.",
+          ne: "बाँडफाँट सकिएपछि तपाईंलाई सेयर पर्‍यो कि परेन भनेर तीनवटा आधिकारिक माध्यमबाट हेर्न सकिन्छ: मेरोसेयरको 'My ASBA' भित्र 'Application Report' मा गएर कम्पनीको छेउमा रहेको 'Report' थिचेर; CDSC को आधिकारिक वेबसाइट (iporesult.cdsc.com.np) मा आफ्नो १६ अंकको BOID नम्बर हालेर; वा बिक्री प्रबन्धकको वेबसाइटमा गएर। आईपीओ पर्ने बित्तिकै भोलिपल्टै बेच्न मिल्दैन। पहिले कम्पनीले ती सेयर CDSC मा दर्ता गरी नेप्से (NEPSE) मा सूचीकरण (Listing) गराउँछ। बाँडफाँट भएको सामान्यतया १ देखि ३ हप्ताभित्र यो प्रक्रिया पूरा भएपछि सेयर तपाईंको मेरोसेयरको 'My Shares' र 'My Portfolio' मा जम्मा भएर देखिन्छ।"
         },
         example: {
-          en: "Always verify both allotment status and DEMAT reflection before planning any secondary sale.",
-          ne: "दोस्रो बजारमा बिक्रीको योजना बनाउनुअघि नतिजा र डिम्याटमा सेयर आएको कुरा पक्का गर्नुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "In MeroShare, where can you check IPO application & allotment status?",
-            ne: "मेरोसेयरमा आईपीओ आवेदन र बाँडफाँटको अवस्था कहाँ हेर्न सकिन्छ?"
-          },
-          options: ["Application Report", "Chart Indicators", "Dividend Tax Calculator"],
-          answer: 0,
-          explain: {
-            en: "MeroShare's Application Report shows your submitted applications and allotment status.",
-            ne: "मेरोसेयरको Application Report बाट आवेदन र बाँडफाँटको विवरण हेर्न सकिन्छ।"
-          }
+          en: "If your BOID is 1301060001234567 and the result shows 'Allotted Quantity: 10', wait until those 10 units visibly show up under 'My Shares' in MeroShare. Only after DEMAT credit and NEPSE listing can you place a sell order in your broker TMS account.",
+          ne: "यदि तपाईंको BOID नम्बरमा नतिजा हेर्दा 'Allotted Quantity: 10' देखायो भने मेरोसेयरको 'My Shares' मा ती १० कित्ता सेयर नदेखिएसम्म पर्खनुहोस्। डिम्याट खातामा सेयर जम्मा भई नेप्सेमा सूचीकरण भएपछि मात्र ब्रोकरको TMS बाट बिक्री अर्डर राख्न सकिन्छ।"
         }
       },
       {
@@ -162,28 +117,12 @@ const COURSES = [
           ne: "सूचीकरणको दिन र दोस्रो बजारमा कारोबार"
         },
         body: {
-          en: "After NEPSE listing, you can hold shares for long-term or sell through a broker's TMS account. Avoid panic buying or emotional selling purely on first-day noise.",
-          ne: "नेप्सेमा सूचीकरण भएपछि सेयर लामो समय राख्न वा ब्रोकरको TMS बाट बेच्न सकिन्छ। पहिलो दिनको हल्लामा मात्र परेर हतारमा किन्ने वा बेच्ने गल्ती नगर्नुहोस्।"
+          en: "When a newly allotted company is officially listed on NEPSE, trading starts on the next market day. For the very first trade in the Special Pre-Open Session (10:30 AM – 10:45 AM), NEPSE sets an opening price range—usually from 1x to 3x of the company's Net Worth per share. Once the first trade executes within that range, the stock enters regular trading hours (11:00 AM – 3:00 PM) with a daily circuit limit of ±10%. At this point, you have two choices: hold the shares as a long-term investor to earn future bonus/cash dividends, or sell them through your broker's TMS (Trade Management System) account to book profits. Remember, if you sell shares, you must transfer them via EDIS in MeroShare within T+1 (the next working day).",
+          ne: "नयाँ कम्पनी नेप्सेमा सूचीकृत (Listing) भएपछि त्यसको भोलिपल्टबाट दोस्रो बजारमा कारोबार सुरु हुन्छ। पहिलो दिन बिहान १०:३० देखि १०:४५ सम्म चल्ने 'Special Pre-Open Session' मा नेप्सेले कम्पनीको प्रतिसेयर नेटवर्थ (Net Worth) को १ गुणादेखि ३ गुणासम्मको सुरुवाती मूल्य सीमा (Opening Range) तोकिदिन्छ। उक्त सीमाभित्र पहिलो कारोबार म्याच भएपछि ११:०० बजेदेखि ३:०० बजेसम्म नियमित बजारमा दैनिक ±१०% सर्किट सीमाभित्र किनबेच चल्छ। अब तपाईंसँग दुई विकल्प हुन्छन्: भविष्यमा बोनस र नगद लाभांश खान लामो समय सेयर होल्ड गर्ने, वा आफ्नो ब्रोकरको TMS खाताबाट सेयर बेचेर नाफा बुक गर्ने। सेयर बेचेमा भोलिपल्ट (T+1) भित्र मेरोसेयरमा गई EDIS मार्फत सेयर हस्तान्तरण गर्न अनिवार्य हुन्छ।"
         },
         example: {
-          en: "Decide beforehand whether you want to hold a company based on business quality or sell at a planned target.",
-          ne: "कम्पनीको व्यवसाय हेरेर राख्ने हो कि तय गरेको लक्ष्यमा बेच्ने हो भन्ने कुरा पहिले नै सोच्नुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "How do you sell allotted shares after listing on NEPSE?",
-            ne: "नेप्सेमा सूचीकरण भएपछि परेको सेयर कसरी बेच्न सकिन्छ?"
-          },
-          options: [
-            "Through a broker TMS account (and EDIS on MeroShare)",
-            "By filling another IPO form",
-            "By calling the bank CRN desk"
-          ],
-          answer: 0,
-          explain: {
-            en: "Listed shares are sold via TMS and transferred on time using MeroShare EDIS.",
-            ne: "सूचीकृत सेयर TMS बाट बिक्री गरिन्छ र मेरोसेयरको EDIS बाट हस्तान्तरण गर्नुपर्छ।"
-          }
+          en: "Suppose a company's Net Worth per share is Rs. 110. On listing day, its opening range will be Rs. 110 to Rs. 330. If it opens at Rs. 300 and hits a +10% positive circuit, the price reaches Rs. 330 on Day 1. Many beginners panic and sell too early or buy blindly at the peak—always decide your target price calmly beforehand.",
+          ne: "मानौँ कुनै कम्पनीको प्रतिसेयर नेटवर्थ रु. ११० छ भने सूचीकरणको दिन यसको ओपनिङ रेन्ज रु. ११० देखि रु. ३३० सम्म हुन्छ। यदि बिहान रु. ३०० मा पहिलो कारोबार भई +१०% पोजेटिभ सर्किट लाग्यो भने पहिलो दिनमै मूल्य रु. ३३० पुग्छ। धेरै नयाँ लगानीकर्ता हल्लाको पछि लागेर हतारमा बेच्ने वा महँगोमा किन्ने गर्छन्—त्यसैले पहिले नै शान्त भएर आफ्नो लक्ष्य तय गर्नुहोस्।"
         }
       },
       {
@@ -192,28 +131,12 @@ const COURSES = [
           ne: "लगानीअघि विवरणपत्र (Prospectus) बुझ्ने तरिका"
         },
         body: {
-          en: "Every IPO publishes a prospectus showing project status, debt, revenue plans, and risk factors. Reading key highlights builds realistic expectations.",
-          ne: "हरेक आईपीओको विवरणपत्रमा परियोजनाको अवस्था, ऋण, आम्दानीको योजना र जोखिम लेखिएको हुन्छ। मुख्य बुँदा पढ्दा यथार्थपरक बुझाइ बन्छ।"
+          en: "Before any company issues an IPO, it must publish an official document called a Prospectus (विवरणपत्र) or Offer Letter (आह्वानपत्र). Instead of applying blindly just because everyone else is applying, spend 5 minutes checking four critical things in the prospectus: (1) Credit Rating—check the grade given by rating agencies like ICRA Nepal or CARE Ratings (Grade 1 or 2 is strong, Grade 4 or 5 indicates high risk); (2) Use of Proceeds—where will the company spend the collected IPO money (building a new project or paying off old debt)?; (3) Financial Projection—look at current EPS, Net Worth per share, and projected profit for the next 3 years; and (4) Lock-in Period—know when promoter and local shares unlock (usually 3 years after allotment).",
+          ne: "कुनै पनि कम्पनीले आईपीओ जारी गर्नुअघि आधिकारिक रूपमा विवरणपत्र (Prospectus) र आह्वानपत्र (Offer Letter) सार्वजनिक गर्छ। अरूले भरेको देखेर आँखा चिम्लेर आवेदन दिनुभन्दा विवरणपत्रमा ४ वटा मुख्य कुरा ५ मिनेट समय दिएर हेर्नुहोस्: (१) क्रेडिट रेटिङ (Credit Rating)—ICRA Nepal वा CARE Ratings ले दिएको ग्रेड हेर्नुहोस् (ग्रेड १ वा २ बलियो मानिन्छ भने ग्रेड ४ वा ५ ले उच्च जोखिम देखाउँछ); (२) पुँजीको उपयोग—आईपीओबाट उठेको पैसा कम्पनीले नयाँ आयोजना बनाउन लगाउँदैछ कि पुरानो ऋण तिर्न?; (३) वित्तीय प्रक्षेपण—हालको प्रतिसेयर आम्दानी (EPS), प्रतिसेयर नेटवर्थ र आगामी ३ वर्षको नाफा अनुमान कस्तो छ?; र (४) लकिङ पिरियड (Lock-in Period)—संस्थापक र स्थानीयको सेयर कहिले खुल्छ (सामान्यतया बाँडफाँट भएको ३ वर्षपछि खुल्छ)।"
         },
         example: {
-          en: "Check whether a hydropower project is already generating power or still under construction.",
-          ne: "जलविद्युत कम्पनीको आयोजना सञ्चालनमा आइसकेको छ कि निर्माणाधीन छ भन्ने कुरा विवरणपत्रबाट बुझ्न सकिन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "Why is reading the IPO prospectus helpful?",
-            ne: "आईपीओ विवरणपत्र पढ्नु किन फाइदाजनक हुन्छ?"
-          },
-          options: [
-            "It explains company details, plans, and risk factors",
-            "It guarantees listing price double",
-            "It replaces DEMAT registration"
-          ],
-          answer: 0,
-          explain: {
-            en: "The prospectus provides official disclosures about operations, finances, and risks.",
-            ne: "विवरणपत्रले कम्पनीको काम, वित्तीय योजना र जोखिमबारे आधिकारिक जानकारी दिन्छ।"
-          }
+          en: "Compare two hydropower IPOs: Company A has a Grade 2 rating, Net Worth of Rs. 115, and has already completed 90% of dam construction. Company B has a Grade 5 rating, Net Worth of Rs. 72 (in loss), and high bank loan interest. Reading the prospectus immediately tells you Company A is fundamentally safer to hold long-term.",
+          ne: "दुईवटा हाइड्रोपावर आईपीओ तुलना गरौँ: कम्पनी 'क' को रेटिङ ग्रेड २ छ, नेटवर्थ रु. ११५ छ र आयोजनाको ९०% निर्माण पूरा भइसकेको छ। कम्पनी 'ख' को रेटिङ ग्रेड ५ छ, नेटवर्थ रु. ७२ (घाटामा) छ र बैंकको ब्याज भार धेरै छ। विवरणपत्र पढेमा कम्पनी 'क' लामो समय होल्ड गर्न सुरक्षित छ भन्ने कुरा तुरुन्तै थाहा हुन्छ।"
         }
       }
     ]
@@ -236,136 +159,56 @@ const COURSES = [
       {
         title: { en: "How NEPSE Secondary Market Works", ne: "नेप्से दोस्रो बजार कसरी चल्छ?" },
         body: {
-          en: "In the secondary market, investors buy and sell already-listed shares among themselves through licensed brokers on NEPSE.",
-          ne: "दोस्रो बजारमा पहिले नै सूचीकृत भइसकेका सेयरहरू लाइसेन्सप्राप्त ब्रोकरमार्फत लगानीकर्ताबीच किनबेच हुन्छन्।"
+          en: "While the primary market (IPO) is where companies sell new shares directly to the public, the secondary market (NEPSE - Nepal Stock Exchange) is where investors buy and sell already-listed shares among themselves. To trade in NEPSE, you cannot buy directly on your own; you must open a trading account with a SEBON-licensed stock broker, which gives you access to TMS (Trade Management System). Regular trading runs Sunday to Thursday from 11:00 AM to 3:00 PM (with a Pre-Open session from 10:30 AM to 10:45 AM). Prices move purely based on supply and demand: when buyers outnumber sellers at a given price, the stock rises; when sellers rush to exit, the price drops.",
+          ne: "प्राथमिक बजार (IPO) मा कम्पनीले सिधै सर्वसाधारणलाई नयाँ सेयर बेच्छ भने दोस्रो बजार (NEPSE - नेपाल स्टक एक्सचेन्ज) मा पहिले नै सूचीकृत भइसकेका सेयरहरू लगानीकर्ताबीच आपसमा किनबेच हुन्छन्। नेप्सेमा कारोबार गर्न आफैँ सिधै मिल्दैन; यसका लागि धितोपत्र बोर्ड (SEBON) बाट लाइसेन्सप्राप्त ब्रोकरकहाँ कारोबार खाता खोलेर TMS (Trade Management System) लिनुपर्छ। नियमित कारोबार आइतबारदेखि बिहीबारसम्म बिहान ११:०० बजेदेखि दिउँसो ३:०० बजेसम्म चल्छ (बिहान १०:३० देखि १०:४५ सम्म Pre-Open सेसन हुन्छ)। यहाँ मूल्य पूर्ण रूपमा माग (Demand) र आपूर्ति (Supply) का आधारमा चल्छ: किन्नेको चाप बढे मूल्य माथि जान्छ भने बेच्नेको चाप बढे मूल्य तल झर्छ।"
         },
         example: {
-          en: "When more buyers step in with strong demand, prices tend to move upward; heavy supply pushes prices down.",
-          ne: "खरिद माग बलियो हुँदा मूल्य माथि जान सक्छ भने बिक्री चाप बढ्दा मूल्य तल झर्न सक्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What happens in the NEPSE secondary market?",
-            ne: "नेप्से दोस्रो बजारमा के हुन्छ?"
-          },
-          options: [
-            "Trading of already-listed shares through brokers",
-            "Printing new currency notes",
-            "Fixing bank interest rates"
-          ],
-          answer: 0,
-          explain: {
-            en: "The secondary market facilitates buying and selling of listed shares.",
-            ne: "दोस्रो बजारमा सूचीकृत सेयरहरूको खरिद-बिक्री कारोबार हुन्छ।"
-          }
+          en: "Suppose NABIL Bank is trading at Rs. 520. If positive quarterly profit news comes out, 500 buyers place orders at Rs. 522–525 while only 100 sellers are available—the price quickly climbs upward. Conversely, if big investors start selling 50,000 kitta while buyers are few, the price drops to Rs. 510.",
+          ne: "मानौँ नबिल बैंकको सेयर रु. ५२० मा कारोबार भइरहेको छ। यदि राम्रो त्रैमासिक नाफाको खबर आयो र बेच्ने १०० कित्ता मात्र हुँदा ५०० कित्ता किन्ने अर्डर आयो भने मूल्य तुरुन्तै बढेर रु. ५२२-५२५ पुग्छ। उल्टो, किन्ने कम हुँदा ठूला लगानीकर्ताले ५०,००० कित्ता बेच्न थाले भने मूल्य घटेर रु. ५१० मा झर्छ।"
         }
       },
       {
         title: { en: "TMS Orders, Limit Price & EDIS", ne: "TMS अर्डर, लिमिट मूल्य र EDIS" },
         body: {
-          en: "In TMS, use limit orders to control your buy or sell price. If you sell shares, complete EDIS on MeroShare promptly so delivery is on time.",
-          ne: "TMS मा आफ्नो खरिद वा बिक्री मूल्य नियन्त्रण गर्न लिमिट अर्डर प्रयोग गर्नुहोस्। सेयर बेचेपछि समयमै मेरोसेयरमा EDIS पूरा गर्नुहोस्।"
+          en: "Inside TMS ('Order Management' → 'Buy/Sell'), you place trades using specific order types. The most common is a 'Limit Order', where you enter the exact company symbol, quantity (kitta), and the maximum price you are willing to pay (for Buy) or minimum price you accept (for Sell). To place a buy order, you must first load collateral (cash) into TMS via ConnectIPS, eSewa, Khalti, or bank transfer. When you sell shares, your responsibility is not over after the order matches! Under NEPSE's T+2 settlement cycle, you must log in to MeroShare ('My EDIS' → 'Transfer Shares') by the next working day (T+1) to electronically authorize transferring those shares from your DEMAT to the buyer. Failing to do EDIS on time attracts a heavy 20% close-out penalty.",
+          ne: "TMS भित्र ('Order Management' → 'Buy/Sell') गएर अर्डर राख्दा सबैभन्दा सुरक्षित र प्रचलित तरिका 'Limit Order' हो। यसमा तपाईंले कम्पनीको संकेत (Symbol), कित्ता संख्या र आफूले किन्न चाहेको अधिकतम मूल्य (Buy गर्दा) वा बेच्न चाहेको न्यूनतम मूल्य (Sell गर्दा) तोक्न सक्नुहुन्छ। सेयर किन्नको लागि पहिले ConnectIPS, eSewa, Khalti वा बैंकबाट TMS मा कोल्याटरल (Collateral) रकम लोड गर्नुपर्छ। त्यस्तै, सेयर बेचिसकेपछि अर्डर म्याच हुँदैमा काम सकिँदैन! नेप्सेको T+2 राफसाफ नियमअनुसार सेयर बेचेको भोलिपल्ट (T+1 भित्र) मेरोसेयरको 'My EDIS' → 'Transfer Shares' मा गएर आफ्नो डिम्याटबाट सेयर हस्तान्तरण (EDIS) गर्नुपर्छ। समयमै EDIS नगरेमा बिक्री रकमको २०% भारी जरिवाना (Close-out penalty) लाग्छ।"
         },
         example: {
-          en: "Instead of chasing a fast-moving candle at any price, place a limit order at your planned level.",
-          ne: "छिटो चलिरहेको मूल्यमा जथाभावी अर्डर राख्नुभन्दा आफूले सोचेको स्तरमा लिमिट अर्डर राख्नु व्यवस्थित हुन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What must a seller remember after selling shares in TMS?",
-            ne: "TMS मा सेयर बेचेपछि बिक्रेताले के गर्न बिर्सनु हुँदैन?"
-          },
-          options: [
-            "Complete EDIS in MeroShare on time",
-            "Apply for a new IPO immediately",
-            "Delete DEMAT details"
-          ],
-          answer: 0,
-          explain: {
-            en: "Timely EDIS in MeroShare transfers sold shares for settlement.",
-            ne: "राफसाफका लागि समयमै मेरोसेयरमा EDIS गर्नुपर्छ।"
-          }
+          en: "Suppose SHIVM is fluctuating between Rs. 545 and Rs. 555. Instead of buying blindly at Rs. 555, you place a Limit Buy order for 50 kitta at Rs. 546—your order only executes if the price comes down to Rs. 546 or lower. Later, if you sell those 50 kitta on Sunday, you must complete EDIS in MeroShare before Monday evening so you receive your cash on Tuesday without any 20% fine.",
+          ne: "मानौँ SHIVM को मूल्य रु. ५४५ देखि रु. ५५५ को बीचमा चलिरहेको छ। हतारमा रु. ५५५ मा किन्नुको सट्टा तपाईंले रु. ५४६ मा ५० कित्ताको Limit Buy अर्डर राख्नुभयो भने मूल्य रु. ५४६ वा सोभन्दा तल झरे मात्र सेयर किनिन्छ। पछि आइतबार ती ५० कित्ता बेच्नुभयो भने सोमबार बेलुकाभित्र मेरोसेयरमा EDIS पूरा गर्नुपर्छ, जसले गर्दा मंगलबार २०% जरिवानाबिना नै बैंक खातामा पैसा आउँछ।"
         }
       },
       {
         title: { en: "Broker Commission, Fees & Capital Gains Tax", ne: "ब्रोकर कमिसन, शुल्क र पुँजीगत लाभकर" },
         body: {
-          en: "Every trade involves statutory charges and broker commission, and selling at a net gain involves capital gains tax.",
-          ne: "हरेक कारोबारमा नियामकीय शुल्क र ब्रोकर कमिसन लाग्छ, अनि नाफामा सेयर बेच्दा पुँजीगत लाभकर लाग्छ।"
+          en: "Every buy and sell transaction in NEPSE includes mandatory charges that affect your actual breakeven price. Both buyers and sellers pay: (1) Broker Commission—tiered between 0.24% to 0.36% depending on the total transaction amount (plus a minimum Rs. 10 for tiny trades); (2) SEBON Fee—0.015% of the transaction amount; and (3) DP Charge—a flat Rs. 25 per company per day for DEMAT transfer. In addition, when you sell shares at a net profit, the government deducts Capital Gains Tax (CGT) directly from your payout: 7.5% tax for individual short-term trades (held less than 365 days) and 5% tax for individual long-term investments (held more than 365 days).",
+          ne: "नेप्सेमा हरेक पटक सेयर किन्दा र बेच्दा केही अनिवार्य शुल्कहरू लाग्छन्, जसले तपाईंको वास्तविक लागत (Breakeven price) निर्धारण गर्छ। किन्ने र बेच्ने दुवै पक्षले तिर्नुपर्ने शुल्कहरू हुन्: (१) ब्रोकर कमिसन—कारोबार रकम अनुसार ०.२४% देखि ०.३६% सम्म (र साना कारोबारमा न्यूनतम रु. १०); (२) धितोपत्र बोर्ड (SEBON) शुल्क—कारोबार रकमको ०.०१५%; र (३) DP शुल्क—प्रतिकम्पनी प्रतिदिन रु. २५। यसका अतिरिक्त, नाफामा सेयर बेच्दा सरकारले पुँजीगत लाभकर (Capital Gains Tax - CGT) काट्छ: व्यक्तिगत लगानीकर्ताले ३६५ दिनभन्दा कम समय होल्ड गरेर बेचेमा नाफाको ७.५% कर लाग्छ भने ३६५ दिनभन्दा बढी होल्ड गरेर बेचेमा ५% मात्र कर लाग्छ।"
         },
         example: {
-          en: "Use the WACC & Net Profit calculator in Tools to estimate net return after fees and tax.",
-          ne: "शुल्क र कर कटाएर कति खुद नाफा रहन्छ भन्ने अनुमान गर्न Tools मा रहेको क्याल्कुलेटर प्रयोग गर्नुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "What reduces your gross sale amount when selling shares at a profit?",
-            ne: "नाफामा सेयर बेच्दा कुल बिक्री रकमबाट के-के घट्छ?"
-          },
-          options: [
-            "Broker commission, regulatory fees, and capital gains tax",
-            "Nothing is deducted",
-            "Only your DEMAT PIN"
-          ],
-          answer: 0,
-          explain: {
-            en: "Transaction fees, commissions, and applicable tax on gain determine net proceeds.",
-            ne: "कारोबार शुल्क, कमिसन र नाफामा लाग्ने कर कटाएर खुद रकम आउँछ।"
-          }
+          en: "If you buy 100 kitta at Rs. 500 (Rs. 50,000), after adding ~0.38% fees + Rs. 25 DP fee, your actual WACC becomes ~Rs. 502.15 per share. If you sell at Rs. 502, you actually make a small loss after selling fees! If you sell at Rs. 600 within 2 months, selling fees are deducted first, and then 7.5% CGT is deducted from your net profit before the broker sends the money to your bank.",
+          ne: "यदि तपाईंले रु. ५०० का दरले १०० कित्ता (रु. ५०,०००) सेयर किन्नुभयो भने करिब ०.३८% शुल्क र रु. २५ DP शुल्क जोडिँदा तपाईंको वास्तविक लागत (WACC) प्रतिसेयर करिब रु. ५०२.१५ पर्न जान्छ। यदि रु. ५०२ मै बेच्नुभयो भने बिक्री शुल्क कटाउँदा उल्टै सानो घाटा हुन्छ! यदि २ महिनाभित्र रु. ६०० मा बेच्नुभयो भने पहिले बिक्री शुल्क घट्छ, अनि बाँकी खुद नाफाबाट ७.५% पुँजीगत लाभकर कटाएर ब्रोकरले तपाईंको बैंकमा पैसा पठाइदिन्छ।"
         }
       },
       {
         title: { en: "Circuit Limits & Volatility", ne: "सर्किट सीमा र मूल्य उतारचढाव" },
         body: {
-          en: "Daily price movement limits curb extreme spikes or drops in a single session, reminding traders not to panic on sharp moves.",
-          ne: "दैनिक मूल्य सीमाहरूले एकै दिनको अत्यधिक उछाल वा गिरावटलाई रोक्छन्, जसले तीव्र चालमा आत्तिन नपर्ने सिकाउँछ।"
+          en: "To protect investors from extreme panic or manipulation in a single day, NEPSE enforces two types of circuit breakers. First, Individual Stock Circuit Limit: any listed company's share price can rise or fall by a maximum of 10% from its previous closing price in one day (and max ±2% per order during Pre-Open). Once a stock hits +10% (Positive Circuit), no orders can be placed above that price; if it hits -10% (Negative Circuit), no orders can be placed below it. Second, NEPSE Index Circuit Breaker: if the overall NEPSE index rises or falls by 4% within the first hour, trading halts for 20 minutes; a 5% move within two hours halts the market for 40 minutes; and a 6% move halts trading for the entire day.",
+          ne: "एकै दिनमा हुने अत्यधिक अस्वाभाविक उछाल वा प्यानिक गिरावटबाट लगानीकर्तालाई जोगाउन नेप्सेले दुई प्रकारका सर्किट नियम लागू गरेको छ। पहिलो, व्यक्तिगत कम्पनीको सर्किट सीमा: कुनै पनि सूचीकृत कम्पनीको मूल्य अघिल्लो दिनको क्लोजिङ मूल्यभन्दा एकै दिनमा अधिकतम +१०% सम्म मात्र बढ्न वा -१०% सम्म मात्र घट्न सक्छ (Pre-Open सेसनमा अधिकतम ±२%)। +१०% (पोजेटिभ सर्किट) लागेपछि त्योभन्दा माथि अर्डर राख्न मिल्दैन र -१०% (नेगेटिभ सर्किट) लागेपछि त्योभन्दा तल अर्डर मिल्दैन। दोस्रो, समग्र नेप्से परिसूचक (Index) सर्किट: कारोबार सुरु भएको पहिलो घण्टामा नेप्से ४% ले घटे वा बढे २० मिनेट, दुई घण्टाभित्र ५% ले घटे वा बढे ४० मिनेट र समग्रमा ६% ले घटे वा बढे दिनभरिकै लागि कारोबार स्थगित हुन्छ।"
         },
         example: {
-          en: "Upper or lower circuit days can make liquidity thin—plan entries and exits calmly.",
-          ne: "सर्किट लागेका दिनमा खरिद-बिक्रीको चाप असामान्य हुन सक्छ, त्यसैले शान्त भएर योजना बनाउनुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "Why do daily circuit limits exist?",
-            ne: "दैनिक सर्किट सीमा किन राखिएको हुन्छ?"
-          },
-          options: [
-            "To limit extreme single-day price swings",
-            "To lock share prices forever",
-            "To cancel all trades"
-          ],
-          answer: 0,
-          explain: {
-            en: "Circuit limits restrain excessive single-day price volatility.",
-            ne: "सर्किट सीमाले एकै दिनको अत्यधिक मूल्य उतारचढावलाई नियन्त्रण गर्छ।"
-          }
+          en: "Suppose a stock closed at Rs. 400 yesterday. Today, its upper circuit ceiling is Rs. 440 (+10%) and its lower circuit floor is Rs. 360 (-10%). If huge positive news hits and 2,00,000 shares are queued on the buy side at Rs. 440 with zero sellers, the stock is locked in a positive circuit. Beginners should avoid placing reckless market-chasing orders without checking if liquidity will trap them later.",
+          ne: "मानौँ हिजो कुनै सेयर रु. ४०० मा बन्द (Close) भएको थियो। आज यसको माथिल्लो सर्किट सीमा रु. ४४० (+१०%) र तल्लो सर्किट सीमा रु. ३६० (-१०%) हुन्छ। यदि राम्रो खबर आएर रु. ४४० मा २,००,००० कित्ता किन्ने अर्डर लाइनमा बस्यो तर बेच्ने कोही भएन भने पोजेटिभ सर्किट लक हुन्छ। भोलिपल्ट बेच्न नपाएर फसिने जोखिम हुने भएकाले नयाँ लगानीकर्ताले सर्किटको पछि अन्धाधुन्ध दौडिनु हुँदैन।"
         }
       },
       {
         title: { en: "Staying Safe From Social Media Tips", ne: "सामाजिक सञ्जालका हल्लाबाट सुरक्षित रहने तरिका" },
         body: {
-          en: "Tips shared in groups often circulate after prices have already moved. Build the habit of checking data and your own risk limit.",
-          ne: "समूह वा सामाजिक सञ्जालमा आउने टिप्स प्रायः मूल्य धेरै बढिसकेपछि फैलिन्छन्। आफैँ तथ्य जाँच्ने र जोखिम सीमा तोक्ने बानी बसाल्नुहोस्।"
+          en: "In the Nepali stock market, Facebook groups, Viber/Telegram channels, Clubhouses, and TikTok videos are flooded with 'inside news', 'cornering rumors', and 'sure-shot targets'. Understand how this trap works: operators or early buyers accumulate shares quietly at low prices, then spread bullish rumors on social media so retail beginners rush in to buy—allowing those early players to dump their shares onto you at the top. Never invest your hard-earned money based on someone else's screenshot or tip. Before buying any stock, always verify official notices on NEPSE's website, check the company's quarterly financial report, inspect the chart structure, and decide how much loss you can afford if the trade goes wrong.",
+          ne: "नेपाली सेयर बजारमा फेसबुक ग्रुप, भाइबर/टेलिग्राम च्यानल र टिकटकतिर 'भित्री सूचना', 'कर्नरिङ हुँदैछ' वा 'टार्गेट यति पुग्छ' भन्ने हल्लाहरू निकै फैलिन्छन्। यो जालो कसरी चल्छ बुझ्नुहोस्: ठूला खेलाडी वा चलाख समूहले सस्तो मूल्यमा पहिले नै सेयर जम्मा गरिसकेका हुन्छन्, अनि सामाजिक सञ्जालमा हल्ला फैलाएर सोझा साना लगानीकर्तालाई महँगोमा किन्न उक्साउँछन् र माथिल्लो मूल्यमा आफ्नो सेयर भिडाएर बाहिरिन्छन्। कसैको स्क्रिनसट वा टिप्सको भरमा आफ्नो मिहिनेतको कमाइ नलगाउनुहोस्। कुनै पनि सेयर किन्नुअघि नेप्सेको आधिकारिक वेबसाइटमा सूचना जाँच्नुहोस्, त्रैमासिक वित्तीय विवरण र चार्ट संरचना हेर्नुहोस्, र गलत भएमा कति घाटा सहन सकिन्छ भन्ने योजना बनाउनुहोस्।"
         },
         example: {
-          en: "Ask yourself: 'If this drops 10% tomorrow, what is my plan?' before clicking Buy.",
-          ne: "किन्नुअघि आफैँलाई सोध्नुहोस्: 'भोलि यो १०% घटेमा मेरो योजना के हो?'"
-        },
-        quiz: {
-          q: {
-            en: "Before buying any stock mentioned online, what should you do?",
-            ne: "अनलाइनमा चर्चा भएको सेयर किन्नुअघि के गर्नुपर्छ?"
-          },
-          options: [
-            "Check fundamentals/chart structure and your risk limit",
-            "Buy with borrowed money immediately",
-            "Skip checking price"
-          ],
-          answer: 0,
-          explain: {
-            en: "Independent analysis and risk planning protect you from late hype entries.",
-            ne: "आफ्नै विश्लेषण र जोखिम योजनाले ढिलो र हतारको खरिदबाट जोगाउँछ।"
-          }
+          en: "Suppose a low-cap finance stock already jumped from Rs. 350 to Rs. 680 in two weeks, and suddenly TikTok videos claim 'It is going to Rs. 1,200!'. If you buy at Rs. 680 without checking that the company is actually in loss, early buyers may dump shares the very next day, leaving you stuck at -30% loss. Always ask: 'Why is this person telling me to buy for free?'",
+          ne: "मानौँ एउटा सानो पुँजी भएको फाइनान्स कम्पनीको सेयर दुई हप्तामै रु. ३५० बाट बढेर रु. ६८० पुगिसक्यो, अनि एक्कासि टिकटक र ग्रुपतिर 'अब रु. १२०० पुग्छ!' भन्ने हल्ला चल्यो। कम्पनी घाटामा छ कि नाफामा छ भन्ने नहेरी रु. ६८० मा किन्नुभयो भने पहिले किनेकाहरूले भोलिपल्टै सेयर बेचिदिन्छन् र तपाईं ३०% घाटामा फस्न सक्नुहुन्छ। सधैँ सोच्नुहोस्: 'कसैले मलाई सित्तैमा नाफा कमाउने टिप्स किन दिँदैछ?'"
         }
       }
     ]
@@ -388,136 +231,56 @@ const COURSES = [
       {
         title: { en: "Understanding the Business Behind the Ticker", ne: "सेयर संकेत पछाडिको व्यवसाय बुझ्ने तरिका" },
         body: {
-          en: "A stock is a partial ownership stake in a real business. Look at how the company earns money, its customers, and sector trends.",
-          ne: "सेयर भनेको वास्तविक व्यवसायको एउटा हिस्सा हो। कम्पनीले कसरी आम्दानी गर्छ, ग्राहक को हुन् र क्षेत्रको अवस्था कस्तो छ भन्ने हेर्नुहोस्।"
+          en: "Many beginners treat stock symbols like NICA, NTC, or CHCL as mere lottery numbers moving up and down on a screen. In reality, buying a share means becoming a legal part-owner of a real business. Fundamental analysis starts with understanding how that business actually makes money, who its customers are, and what drives its sector. In NEPSE, every sector works differently: Commercial Banks earn primarily from the interest spread between deposits and loans (watch their NPL or Non-Performing Loan ratio); Hydropower companies depend on river water flow, PPA (Power Purchase Agreement) rates, and debt repayment; Insurance companies rely on premium collection and investment returns; and Manufacturing companies depend on product demand and raw material costs.",
+          ne: "धेरै नयाँ लगानीकर्ताले NICA, NTC वा CHCL जस्ता सेयर संकेत (Ticker) लाई स्क्रिनमा तलमाथि गर्ने अंक मात्र ठान्छन्। तर वास्तविकतामा सेयर किन्नु भनेको एउटा वास्तविक व्यवसायको कानुनी हिस्सेदार (मालिक) बन्नु हो। फन्डामेन्टल एनालाइसिसको सुरुवात त्यो व्यवसायले कसरी पैसा कमाउँछ, ग्राहक को हुन् र त्यो क्षेत्रको अवस्था कस्तो छ भन्ने बुझाइबाट हुन्छ। नेप्सेमा हरेक क्षेत्रको कमाइ फरक हुन्छ: वाणिज्य बैंकले निक्षेप र कर्जाको ब्याज अन्तर (Spread) बाट कमाउँछन् (यहाँ खराब कर्जा अर्थात् NPL हेर्नुपर्छ); जलविद्युत कम्पनी नदीको पानी बहाव, PPA दर र ऋण तिर्ने क्षमतामा निर्भर हुन्छन्; बीमा कम्पनी प्रिमियम संकलनमा र उत्पादनमूलक कम्पनी सामान बिक्रीमा निर्भर हुन्छन्।"
         },
         example: {
-          en: "A hydropower company's revenue depends on generation capacity and power sales, while banks depend on lending, deposits, and asset quality.",
-          ne: "जलविद्युतको आम्दानी विद्युत उत्पादन र बिक्रीमा निर्भर हुन्छ भने बैंकको अवस्था कर्जा, निक्षेप र कर्जाको गुणस्तरमा भर पर्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What does owning a share represent?",
-            ne: "सेयरको स्वामित्वले के जनाउँछ?"
-          },
-          options: [
-            "Partial ownership in a company",
-            "A fixed bank savings account",
-            "Guaranteed zero risk"
-          ],
-          answer: 0,
-          explain: {
-            en: "Shares represent ownership units in a company.",
-            ne: "सेयरले कम्पनीको स्वामित्वको अंश जनाउँछ।"
-          }
+          en: "Suppose you want to invest in a Commercial Bank. Checking its quarterly report shows its business grew by 12%, but its Non-Performing Loan (NPL) jumped from 1.5% to 4.8%. Because bad loans force banks to set aside money as provisioning, its net profit will drop. Understanding the business model immediately warns you before buying.",
+          ne: "मानौँ तपाईं कुनै वाणिज्य बैंकमा लगानी गर्न चाहनुहुन्छ। त्रैमासिक रिपोर्ट हेर्दा बैंकको व्यवसाय १२% बढेको देखियो, तर खराब कर्जा (NPL) १.५% बाट बढेर ४.८% पुगेको रहेछ। खराब कर्जा बढ्दा बैंकले नाफाबाट ठूलो रकम जोखिम कोष (Provisioning) मा छुट्याउनुपर्छ, जसले खुद नाफा घटाउँछ। व्यवसायको प्रकृति बुझ्दा किन्नुअघि नै यो जोखिम थाहा हुन्छ।"
         }
       },
       {
         title: { en: "EPS & Quarterly Earnings Quality", ne: "EPS र त्रैमासिक आम्दानीको गुणस्तर" },
         body: {
-          en: "Earnings Per Share (EPS) shows net profit per share. Compare recurring operational profit rather than one-off accounting adjustments.",
-          ne: "EPS ले प्रतिसेयर खुद नाफा देखाउँछ। एकपटक मात्र आउने आम्दानीभन्दा नियमित व्यवसायको नाफा हेर्नु बढी विश्वसनीय हुन्छ।"
+          en: "Earnings Per Share (EPS - प्रतिसेयर आम्दानी) is one of the most important numbers in a financial report. It is calculated by dividing the company's total Net Profit by its total number of listed shares. A higher and steadily growing EPS means the company is generating more profit for every single share you own. However, smart investors always check 'earnings quality': did the profit come from regular core business operations (like selling electricity or interest income), or did it jump temporarily because the company sold a piece of land or shares of another company? Core operational profit is sustainable year after year, whereas one-off gains may not repeat next quarter.",
+          ne: "प्रतिसेयर आम्दानी (EPS - Earnings Per Share) वित्तीय विवरणको सबैभन्दा महत्त्वपूर्ण सूचक हो। कम्पनीको कुल खुद नाफा (Net Profit) लाई कुल सेयर संख्याले भाग गरेर EPS निकालिन्छ। उच्च र निरन्तर बढ्दो EPS ले कम्पनीले तपाईंको प्रत्येक सेयर बराबर राम्रो नाफा कमाइरहेको छ भन्ने देखाउँछ। तर चतुर लगानीकर्ताले सधैँ 'आम्दानीको गुणस्तर' जाँच्छन्: नाफा नियमित मुख्य व्यवसाय (जस्तै बिजुली बिक्री वा ब्याज आम्दानी) बाट आएको हो कि जग्गा वा अरू कम्पनीको सेयर बेचेर एकपटक मात्र आएको हो? नियमित व्यवसायबाट आउने नाफा दिगो हुन्छ भने एकपटकको आम्दानी अर्को त्रैमासमा नदोहोरिन सक्छ।"
         },
         example: {
-          en: "Rising EPS supported by core operations is stronger than a sudden spike from non-core items.",
-          ne: "मुख्य व्यवसायबाट बढेको EPS गैर-मुख्य आम्दानीबाट उफ्रिएको EPS भन्दा बढी बलियो मानिन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What is more reliable when reviewing EPS?",
-            ne: "EPS समीक्षा गर्दा के बढी भरपर्दो हुन्छ?"
-          },
-          options: [
-            "Consistent core business earnings",
-            "Unverified rumors",
-            "Ignoring losses"
-          ],
-          answer: 0,
-          explain: {
-            en: "Sustainable core operating earnings reflect true business strength.",
-            ne: "दिगो मुख्य व्यवसायको आम्दानीले वास्तविक अवस्था देखाउँछ।"
-          }
+          en: "Suppose Company X has 1 crore shares and earns Rs. 25 crore in net profit—its EPS is Rs. 25. Last year its EPS was Rs. 18, and the year before it was Rs. 14. This steady upward trend (14 → 18 → 25) from core sales shows a healthy, growing business worth tracking.",
+          ne: "मानौँ कम्पनी 'X' को १ करोड कित्ता सेयर छ र यसले रु. २५ करोड खुद नाफा कमायो भने यसको EPS रु. २५ हुन्छ। गत वर्ष यसको EPS रु. १८ थियो र अघिल्लो वर्ष रु. १४ थियो। मुख्य व्यवसायबाटै यसरी लगातार बढेको EPS (१४ → १८ → २५) ले कम्पनी स्वस्थ र प्रगतिशील छ भन्ने प्रमाणित गर्छ।"
         }
       },
       {
         title: { en: "P/E Ratio in Context", ne: "सन्दर्भसहित P/E अनुपात बुझ्ने तरिका" },
         body: {
-          en: "Price-to-Earnings (P/E) divides share price by EPS. Always compare P/E with peers in the same sector and growth prospects.",
-          ne: "सेयर मूल्यलाई EPS ले भाग गर्दा P/E अनुपात आउँछ। यसलाई सधैँ उही क्षेत्रका अरू कम्पनी र वृद्धिको सम्भावनासँग दाँजेर हेर्नुहोस्।"
+          en: "The Price-to-Earnings (P/E) Ratio tells you how expensive or cheap a stock is relative to its profit. It is calculated by dividing the current Market Price per Share by the annualized EPS (P/E = Share Price ÷ EPS). Simply put, a P/E of 15 means investors are willing to pay Rs. 15 for every Rs. 1 of annual profit the company earns. Never judge a P/E ratio in isolation—always compare it with other companies in the exact same sector! In NEPSE, Commercial Banks generally trade at lower P/E ratios (e.g., 12–20), while Microfinance, Life Insurance, or high-growth Hydropower companies often trade at higher P/E ratios (e.g., 25–45). Also watch out for negative P/E, which means the company is currently in net loss.",
+          ne: "P/E अनुपात (Price-to-Earnings Ratio) ले कम्पनीको नाफाको तुलनामा सेयर मूल्य सस्तो छ कि महँगो छ भन्ने देखाउँछ। हालको बजार मूल्यलाई वार्षिक EPS ले भाग गरेर P/E निकालिन्छ (P/E = सेयर मूल्य ÷ EPS)। सरल भाषामा, P/E १५ हुनुको अर्थ कम्पनीले कमाउने प्रति रु. १ नाफाका लागि लगानीकर्ता रु. १५ तिर्न तयार छन् भन्ने हो। P/E लाई कहिल्यै एक्लै नहेर्नुहोस्—सधैँ उही क्षेत्रका अरू कम्पनीसँग दाँजेर हेर्नुहोस्! नेप्सेमा वाणिज्य बैंकको P/E प्रायः कम (१२–२० को हाराहारी) हुन्छ भने लघुवित्त, जीवन बीमा वा उच्च वृद्धिदर भएका जलविद्युतको P/E अलि बढी (२५–४५) हुन सक्छ। यदि P/E ऋणात्मक (Negative) छ भने कम्पनी घाटामा छ भन्ने बुझ्नुपर्छ।"
         },
         example: {
-          en: "A high P/E may reflect high growth expectations or overvaluation—check earnings growth to judge which.",
-          ne: "उच्च P/E ले उच्च वृद्धिको अपेक्षा वा महँगो मूल्याङ्कन दुवै देखाउन सक्छ—नाफा वृद्धिसँग दाँजेर बुझ्नुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "How is the basic P/E ratio calculated?",
-            ne: "सामान्य P/E अनुपात कसरी निकालिन्छ?"
-          },
-          options: [
-            "Share Price divided by EPS",
-            "EPS multiplied by Share Price",
-            "Total kitta minus cash"
-          ],
-          answer: 0,
-          explain: {
-            en: "P/E ratio equals current share price divided by earnings per share (EPS).",
-            ne: "सेयर मूल्यलाई EPS ले भाग गर्दा P/E अनुपात प्राप्त हुन्छ।"
-          }
+          en: "Bank A trades at Rs. 400 with an EPS of Rs. 25, so its P/E is 16 (400 ÷ 25). Bank B trades at Rs. 360 with an EPS of Rs. 12, so its P/E is 30 (360 ÷ 12). Even though Bank B's share price looks cheaper (Rs. 360 vs Rs. 400), Bank A is actually much better valued because it earns more than double the profit per share.",
+          ne: "बैंक 'क' को सेयर मूल्य रु. ४०० छ र EPS रु. २५ छ भने यसको P/E १६ (४०० ÷ २५) हुन्छ। बैंक 'ख' को सेयर मूल्य रु. ३६० छ तर EPS रु. १२ मात्र छ भने यसको P/E ३० (३६० ÷ १२) हुन्छ। हेर्दा बैंक 'ख' को मूल्य सस्तो (रु. ३६०) देखिए पनि वास्तविक मूल्याङ्कनमा बैंक 'क' धेरै सस्तो र बलियो छ किनकि यसले प्रतिसेयर दोब्बरभन्दा बढी नाफा कमाइरहेको छ।"
         }
       },
       {
         title: { en: "Reserves, Debt & Financial Cushion", ne: "जगेडा कोष, ऋण र वित्तीय सुरक्षा" },
         body: {
-          en: "Strong reserves and manageable debt help a company handle tough cycles without heavy interest strain.",
-          ne: "बलियो जगेडा कोष र धान्न सकिने ऋणले कठिन समयमा कम्पनीलाई ब्याजको चापबाट जोगाउँछ।"
+          en: "Profit alone does not tell the whole story; you must also inspect the Balance Sheet—specifically Reserves & Surplus (जगेडा कोष) and Long-Term Debt (दीर्घकालीन ऋण). Reserves are the accumulated profits the company has saved over the years instead of spending everything. A large reserve fund increases the company's Net Worth per share, protects it during economic downturns, and gives it the capacity to distribute generous bonus shares in the future. On the other hand, check how much debt the company carries. If a company has massive bank loans and interest rates rise, a huge portion of its operating profit goes straight into paying bank interest, leaving very little net profit for shareholders.",
+          ne: "नाफा मात्र हेरेर कम्पनीको पूरा अवस्था थाहा हुँदैन; यसका लागि वासलात (Balance Sheet) मा रहेको जगेडा कोष (Reserves & Surplus) र दीर्घकालीन ऋण (Debt) पनि जाँच्नुपर्छ। जगेडा कोष भनेको कम्पनीले विगतका वर्षहरूमा कमाएर खर्च नगरी बचाएर राखेको सञ्चित नाफा हो। ठूलो जगेडा कोष हुँदा प्रतिसेयर नेटवर्थ बलियो हुन्छ, आर्थिक मन्दीमा कम्पनी टिक्न सक्छ र भविष्यमा राम्रो बोनस सेयर दिने क्षमता बढ्छ। अर्कोतर्फ, कम्पनीको ऋण कति छ हेर्नुहोस्। यदि कम्पनीमा अत्यधिक बैंक ऋण छ भने कमाएको सञ्चालन नाफाको ठूलो हिस्सा बैंकको ब्याज तिर्दैमा सकिन्छ, जसले गर्दा सेयरधनीका लागि खुद नाफा निकै कम बच्छ।"
         },
         example: {
-          en: "Before buying, check whether interest expenses are eating up most of operating profit.",
-          ne: "किन्नुअघि सञ्चालन नाफाको धेरै हिस्सा ब्याज खर्चमै त सकिँदैन भन्ने हेर्नुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "Why examine debt alongside earnings?",
-            ne: "नाफासँगै ऋणको अवस्था किन हेर्नुपर्छ?"
-          },
-          options: [
-            "Heavy debt and interest costs can strain profits",
-            "Debt always increases share price",
-            "Debt has no impact on companies"
-          ],
-          answer: 0,
-          explain: {
-            en: "High debt loads can increase interest burden and financial risk.",
-            ne: "अत्यधिक ऋणले ब्याज भार र वित्तीय जोखिम बढाउन सक्छ।"
-          }
+          en: "Suppose a hydropower company has a paid-up capital of Rs. 100 crore and a Reserve fund of Rs. 80 crore—its Net Worth per share is Rs. 180, showing strong financial health and bonus capacity. Conversely, if a company has Rs. 100 crore capital, negative reserves of -Rs. 30 crore (Net Worth Rs. 70), and heavy unpaid loan interest, it cannot declare dividends until it first covers all past losses.",
+          ne: "मानौँ एउटा जलविद्युत कम्पनीको चुक्ता पुँजी रु. १०० करोड छ र जगेडा कोषमा रु. ८० करोड जम्मा छ भने यसको प्रतिसेयर नेटवर्थ रु. १८० हुन्छ, जसले बलियो वित्तीय अवस्था र बोनस दिन सक्ने क्षमता देखाउँछ। उल्टो, चुक्ता पुँजी रु. १०० करोड तर जगेडा कोष -रु. ३० करोड (नेटवर्थ रु. ७०) र भारी ऋण ब्याज छ भने पुरानो घाटा पूर्ति नभएसम्म कम्पनीले लाभांश दिन सक्दैन।"
         }
       },
       {
         title: { en: "Bonus Shares, Cash Dividend & WACC", ne: "बोनस सेयर, नगद लाभांश र WACC" },
         body: {
-          en: "Bonus shares add extra kitta and adjust your cost basis; cash dividend gives direct cash. Update your WACC after bonus allotments.",
-          ne: "बोनस सेयरले कित्ता थप्छ र लागत समायोजन गर्छ; नगद लाभांशले सिधै रकम दिन्छ। बोनसपछि आफ्नो WACC अद्यावधिक राख्नुहोस्।"
+          en: "When a profitable company rewards its shareholders at the end of the fiscal year, it announces dividends—usually in two forms: Bonus Shares (बोनस सेयर) and Cash Dividend (नगद लाभांश). Bonus shares give you extra kitta of the same company for free, increasing your total share count, while cash dividend deposits money directly into your bank account (after a 5% dividend tax). Important rule: on the 'Book Closure Date', NEPSE automatically adjusts the share price downward in proportion to the bonus percentage. Also, whenever you receive bonus shares, you must update your WACC (Weighted Average Cost of Capital) inside MeroShare ('My Purchase Source'), because bonus shares have a base cost of Rs. 100 per share, which lowers your average buying cost.",
+          ne: "नाफामा रहेको कम्पनीले आर्थिक वर्षको अन्त्यमा सेयरधनीलाई प्रतिफल स्वरूप लाभांश (Dividend) घोषणा गर्छ, जुन मुख्यतः दुई प्रकारको हुन्छ: बोनस सेयर (Bonus Share) र नगद लाभांश (Cash Dividend)। बोनस सेयरले तपाईंको डिम्याट खातामा सोही कम्पनीको थप कित्ता सेयर सित्तैमा थपिदिन्छ भने नगद लाभांशमा ५% लाभांश कर कटाएर सिधै बैंक खातामा पैसा आउँछ। महत्त्वपूर्ण नियम: 'बुक क्लोज' (Book Closure) को दिन नेप्सेले बोनस प्रतिशतको अनुपातमा सेयर मूल्य स्वतः समायोजन (Price Adjustment) गरेर घटाउँछ। साथै, बोनस सेयर प्राप्त भएपछि मेरोसेयरको 'My Purchase Source' मा गएर आफ्नो WACC (औसत लागत) अद्यावधिक गर्नुपर्छ, किनकि बोनस सेयरको लागत रु. १०० गणना हुँदा तपाईंको औसत खरिद मूल्य घट्छ।"
         },
         example: {
-          en: "Use the WACC calculator in Tools whenever you add shares or track average cost.",
-          ne: "थप सेयर जोड्दा वा औसत लागत हिसाब गर्दा Tools मा रहेको WACC क्याल्कुलेटर प्रयोग गर्नुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "What should you update after receiving bonus shares?",
-            ne: "बोनस सेयर पाएपछि के अद्यावधिक गर्नुपर्छ?"
-          },
-          options: [
-            "Total share quantity and adjusted average cost (WACC)",
-            "Your bank CRN PIN",
-            "NEPSE trading hours"
-          ],
-          answer: 0,
-          explain: {
-            en: "Bonus shares increase share count and adjust your weighted average cost.",
-            ne: "बोनस सेयरले सेयर संख्या बढाउँछ र औसत लागत समायोजन गर्छ।"
-          }
+          en: "Suppose you bought 100 kitta at Rs. 500 (total cost Rs. 50,000), and the company gives a 20% bonus share (20 extra kitta). Now you own 120 kitta total! Since the 20 bonus kitta are valued at Rs. 100 face value (Rs. 2,000), your new total cost is Rs. 52,000 across 120 kitta, lowering your WACC per share from Rs. 500 down to Rs. 433.33.",
+          ne: "मानौँ तपाईंले रु. ५०० का दरले १०० कित्ता सेयर (कुल लागत रु. ५०,०००) किन्नुभएको थियो, र कम्पनीले २०% बोनस सेयर (थप २० कित्ता) दियो। अब तपाईंसँग कुल १२० कित्ता सेयर हुन्छ! बोनस २० कित्ताको अंकित मूल्य रु. १०० का दरले रु. २,००० जोडिँदा कुल लागत रु. ५२,००० हुन्छ र १२० कित्ताले भाग गर्दा तपाईंको प्रतिसेयर औसत लागत (WACC) रु. ५०० बाट घटेर रु. ४३३.३३ मा झर्छ।"
         }
       }
     ]
@@ -539,133 +302,95 @@ const COURSES = [
     lessons: [
       {
         title: { en: "Trend Structure: HH/HL vs LH/LL", ne: "ट्रेन्ड संरचना: HH/HL र LH/LL" },
+        visualDiagram: `UPTREND (HH / HL)                 DOWNTREND (LH / LL)
+          HH (2740)                  High (2740)
+             /\\                          \\
+   HH (2650)/  \\                          \\   LH (2660)
+      /\\   /    \\                          \\    /\\
+     /  \\ /      \\                          \\  /  \\
+    /    HL       \\                          \\/    \\   LH (2570)
+   /   (2580)      \\                     LL (2600)  \\    /\\
+Start               \\                                \\  /  \\
+(2500)               ...                              \\/    \\
+                                                  LL (2510)  LL (2450)`,
         body: {
-          en: "Uptrends form higher highs and higher lows; downtrends form lower highs and lower lows. Structure shows who currently has control.",
-          ne: "अपट्रेन्डमा माथिल्ला उच्च र तल्ला उच्च बन्छन्; डाउनट्रेन्डमा तल्ला निम्न बन्छन्। संरचनाले हाल कसको नियन्त्रण छ भन्ने देखाउँछ।"
+          en: "Stock prices never move in a straight vertical line; they move in zig-zag waves. Reading 'Trend Structure' means observing the peaks (Highs) and valleys (Lows) of those waves to see whether buyers or sellers are in control:\n\nUPTREND (HH / HL)                 DOWNTREND (LH / LL)\n          HH (2740)                  High (2740)\n             /\\                          \\\n   HH (2650)/  \\                          \\   LH (2660)\n      /\\   /    \\                          \\    /\\\n     /  \\ /      \\                          \\  /  \\\n    /    HL       \\                          \\/    \\   LH (2570)\n   /   (2580)      \\                     LL (2600)  \\    /\\\nStart               \\                                \\  /  \\\n(2500)               ...                              \\/    \\\n                                                  LL (2510)  LL (2450)\n\n• Uptrend (HH / HL): When each new rally reaches a higher peak than the previous one (Higher High - HH) and each pullback stops at a higher bottom than the previous dip (Higher Low - HL), the market is in a confirmed uptrend.\n• Downtrend (LH / LL): When each bounce fails to reach the previous peak (Lower High - LH) and each drop breaks below the previous bottom (Lower Low - LL), sellers are dominating.\n• Sideways / Range: When highs and lows stay roughly equal horizontally, the market is consolidating before its next big move.",
+          ne: "सेयरको मूल्य कहिल्यै सिधा रेखामा माथि वा तल जाँदैन; यो छाल (Wave) जस्तै तलमाथि हुँदै चल्छ। 'ट्रेन्ड संरचना' (Trend Structure) बुझ्नु भनेको ती छालका चुचुरा (Highs) र पिँध (Lows) हेरेर बजारमा किन्नेको नियन्त्रण छ कि बेच्नेको भन्ने पत्ता लगाउनु हो:\n\nUPTREND (HH / HL)                 DOWNTREND (LH / LL)\n          HH (2740)                  High (2740)\n             /\\                          \\\n   HH (2650)/  \\                          \\   LH (2660)\n      /\\   /    \\                          \\    /\\\n     /  \\ /      \\                          \\  /  \\\n    /    HL       \\                          \\/    \\   LH (2570)\n   /   (2580)      \\                     LL (2600)  \\    /\\\nStart               \\                                \\  /  \\\n(2500)               ...                              \\/    \\\n                                                  LL (2510)  LL (2450)\n\n• अपट्रेन्ड (Uptrend - HH / HL): जब मूल्यको हरेक नयाँ उछाल अघिल्लो चुचुरोभन्दा माथि पुग्छ (Higher High - HH) र घट्दा पनि अघिल्लो पिँधभन्दा माथि नै अडिन्छ (Higher Low - HL), तब बजार बलियो अपट्रेन्डमा छ भन्ने बुझिन्छ।\n• डाउनट्रेन्ड (Downtrend - LH / LL): जब मूल्य बढ्दा अघिल्लो चुचुरोसम्म पुग्न सक्दैन (Lower High - LH) र घट्दा अघिल्लो पिँधलाई पनि तोडेर अझ तल झर्छ (Lower Low - LL), तब बजार डाउनट्रेन्डमा हुन्छ।\n• साइडवेज (Sideways): जब चुचुरा र पिँध एउटै तेर्सो दायराभित्र सीमित रहन्छन्, बजारले अर्को ठूलो चालको तयारी गरिरहेको हुन्छ।"
         },
         example: {
-          en: "If price keeps making lower highs and breaking support lows, trend pressure is downward.",
-          ne: "मूल्यले लगातार तल्ला उच्च बनाउँदै सपोर्ट तोड्छ भने ट्रेन्डको दबाब तलतिर छ भन्ने बुझिन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What does a sequence of higher highs and higher lows indicate?",
-            ne: "लगातार माथिल्ला उच्च र तल्ला उच्च बन्नुले के संकेत गर्छ?"
-          },
-          options: ["Uptrend structure", "Downtrend structure", "Closed market"],
-          answer: 0,
-          explain: {
-            en: "Higher highs and higher lows define an upward trend.",
-            ne: "माथिल्ला उच्च र तल्ला उच्च बन्दै जानु अपट्रेन्डको पहिचान हो।"
-          }
+          en: "Imagine NEPSE climbs from 2,500 to 2,650 (High), pulls back to 2,580 (Higher Low—staying well above 2,500), and then rallies to 2,740 (Higher High—breaking above 2,650). This HH/HL staircase confirms an uptrend. However, if it later fails at 2,700 (Lower High) and breaks below 2,580 (Lower Low), the uptrend structure has broken down.",
+          ne: "कल्पना गर्नुहोस् नेप्से २,५०० बाट बढेर २,६५० (High) पुग्यो, त्यसपछि घटेर २,५८० मा अडियो (Higher Low — जुन २,५०० भन्दा माथि नै छ), र फेरि बढेर २,७४० (Higher High — जुन २,६५० भन्दा माथि छ) पुग्यो। यो भर्याङ जस्तो संरचनाले अपट्रेन्ड पुष्टि गर्छ। तर पछि २,७०० बाटै फर्किएर (Lower High) २,५८० भन्दा तल झर्‍यो (Lower Low) भने अपट्रेन्ड भत्किएको संकेत मिल्छ।"
         }
       },
       {
         title: { en: "Volume: Measuring Conviction", ne: "भोल्युम: सहभागिता र बल जाँच्ने तरिका" },
+        visualDiagram: `PRICE:   ---[Resistance Rs. 400]---  /‾‾‾ (Breakout!)
+               /\\      /\\           /
+              /  \\    /  \\         /
+             /    \\  /    \\       /
+                   \\/      \\_____/
+
+VOLUME:     |      |               |||  <-- High Volume Surge!
+           |||    ||      |       |||||
+          |||||  ||||    ||      |||||||`,
         body: {
-          en: "Volume tells you how many shares traded. Strong moves backed by expanding volume carry more weight than quiet drifts.",
-          ne: "भोल्युमले कति सेयर किनबेच भयो भन्ने देखाउँछ। बढ्दो भोल्युमसहितको चाल शान्त चालभन्दा बढी अर्थपूर्ण हुन्छ।"
+          en: "If price shows you *where* the market is moving, Volume shows you *how much real money and conviction* is behind that move. Volume measures the total number of shares (or total turnover amount) traded during a specific time period.\n\nPRICE:   ---[Resistance Rs. 400]---  /‾‾‾ (Breakout!)\n               /\\      /\\           /\n              /  \\    /  \\         /\n             /    \\  /    \\       /\n                   \\/      \\_____/\n\nVOLUME:     |      |               |||  <-- High Volume Surge!\n           |||    ||      |       |||||\n          |||||  ||||    ||      |||||||\n\n• Strong Breakout: A price breakout accompanied by high, expanding volume means big institutions and broad market participants are actively buying—making the move reliable.\n• Weak Rally: If a stock rises slowly on very low, shrinking volume, it lacks strong buyer participation and can easily reverse.\n• Healthy Pullback: During a dip in an uptrend, volume should shrink (showing sellers are weak), and then spike again when buyers push the price back up.",
+          ne: "मूल्य (Price) ले बजार *कता* गइरहेको छ देखाउँछ भने भोल्युम (Volume) ले त्यो चालको पछाडि *कति वास्तविक पैसा र बल* छ भन्ने प्रमाणित गर्छ। भोल्युमले निश्चित समयमा कारोबार भएको कुल सेयर संख्या (वा कुल कारोबार रकम) नाप्छ।\n\nPRICE:   ---[Resistance Rs. 400]---  /‾‾‾ (Breakout!)\n               /\\      /\\           /\n              /  \\    /  \\         /\n             /    \\  /    \\       /\n                   \\/      \\_____/\n\nVOLUME:     |      |               |||  <-- उच्च भोल्युम!\n           |||    ||      |       |||||\n          |||||  ||||    ||      |||||||\n\n• बलियो ब्रेकआउट: यदि कुनै सेयरको मूल्य बढ्दा भोल्युम पनि निकै बढेको छ भने ठूला लगानीकर्ता र धेरै सहभागीहरूले सक्रिय रूपमा किनिरहेका छन् भन्ने बुझिन्छ, जुन भरपर्दो हुन्छ।\n• कमजोर बढाइ: एकदमै कम भोल्युममा मूल्य बिस्तारै बढेको छ भने त्यो कमजोर चाल हो र छिट्टै तल खस्न सक्छ।\n• स्वस्थ करेक्सन: अपट्रेन्डमा मूल्य अलिकति घट्दा (Pullback) भोल्युम घट्नु र फेरि बढ्दा भोल्युम ह्वात्तै बढ्नु सबैभन्दा स्वस्थ संकेत मानिन्छ।"
         },
         example: {
-          en: "Check the NEPSE Learning Chart on Home to see how price bars behave across sessions.",
-          ne: "होमपेजको NEPSE Learning Chart मा विभिन्न अवधिको मूल्य चाल कस्तो देखिन्छ भन्ने हेर्न सक्नुहुन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What does volume measure on a chart?",
-            ne: "चार्टमा भोल्युमले के मापन गर्छ?"
-          },
-          options: [
-            "Number of shares traded",
-            "Company dividend tax",
-            "IPO lottery number"
-          ],
-          answer: 0,
-          explain: {
-            en: "Volume measures trading activity / share quantity exchanged.",
-            ne: "भोल्युमले कारोबार भएको सेयर संख्या र सहभागिता मापन गर्छ।"
-          }
+          en: "Suppose a hydropower stock has been stuck below Rs. 400 for months with an average daily volume of 40,000 kitta. Suddenly, one day it breaks above Rs. 405 with 3,50,000 kitta traded! That nearly 9x volume surge proves real demand has entered, making the breakout far more trustworthy than a move on 25,000 kitta.",
+          ne: "मानौँ एउटा जलविद्युत कम्पनीको सेयर महिनौँदेखि रु. ४०० मुनि अड्किएको थियो र दैनिक औसत भोल्युम ४०,००० कित्ता मात्र थियो। अचानक एक दिन ३,५०,००० कित्ताको भोल्युमसहित मूल्य रु. ४०५ नाघ्यो! करिब ९ गुणा बढेको यो भोल्युमले बजारमा वास्तविक खरिद माग पसेको पुष्टि गर्छ, जुन २५,००० कित्ताको भोल्युममा भएको बढाइभन्दा धेरै विश्वसनीय हुन्छ।"
         }
       },
       {
         title: { en: "Moving Averages for Trend Clarity", ne: "ट्रेन्ड स्पष्ट पार्न मुभिङ एभरेज" },
+        visualDiagram: `BULLISH (Price Above MA)         BEARISH (Price Below MA)
+                 /\\  <-- Price                \\
+         /\\     /  \\                           \\    /\\  <-- Rejection
+        /  \\   /    \\                           \\  /  \\
+   ----/----\\-/------\\--- (20/50 MA)     --------\\/----\\------ (20/50 MA)
+  /          \\/ <-- Bounce Support                      \\  <-- Price`,
         body: {
-          en: "Moving averages smooth daily noise so you see the underlying direction without getting shaken by every small wiggle.",
-          ne: "मुभिङ एभरेजले साना उतारचढाव सहज बनाएर मुख्य दिशा देखाउँछ, जसले साना हल्लामा आत्तिन दिँदैन।"
+          en: "A Moving Average (MA) is a smooth curved line plotted on a chart that calculates the average closing price of a stock over a chosen number of past days (for example, 20-day, 50-day, or 200-day MA). Daily stock prices jump up and down erratically due to minor news or emotion, which confuses beginners. A Moving Average filters out that daily noise so you can clearly see the true direction of the trend:\n\nBULLISH (Price Above MA)         BEARISH (Price Below MA)\n                 /\\  <-- Price                \\\n         /\\     /  \\                           \\    /\\  <-- Rejection\n        /  \\   /    \\                           \\  /  \\\n   ----/----\\-/------\\--- (20/50 MA)     --------\\/----\\------ (20/50 MA)\n  /          \\/ <-- Bounce Support                      \\  <-- Price\n\n• When price stays consistently ABOVE a rising Moving Average (like the 20 EMA or 50 SMA), the trend is bullish and the line often acts as dynamic support where buyers step in during dips.\n• When price stays BELOW a falling Moving Average, the trend is bearish and the line acts as overhead resistance.\n• Popular settings: 20-day MA tracks short-term momentum, 50-day MA tracks medium-term trend, and 200-day MA shows the major long-term market trend.",
+          ne: "मुभिङ एभरेज (Moving Average - MA) भनेको चार्टमा देखिने एउटा सफा बाङ्गो रेखा हो, जसले विगतका निश्चित दिनहरूको (जस्तै २० दिन, ५० दिन वा २०० दिनको) औसत क्लोजिङ मूल्य जोडेर देखाउँछ। दैनिक सेयर मूल्य स-साना हल्ला वा भावनाका कारण दिनहुँ तलमाथि उफ्रिरहन्छ, जसले नयाँ सिकारुलाई अलमलमा पार्छ। मुभिङ एभरेजले ती साना दैनिक झट्काहरूलाई सम्याएर बजारको मुख्य दिशा प्रस्ट देखाउँछ:\n\nBULLISH (मूल्य MA भन्दा माथि)       BEARISH (मूल्य MA भन्दा तल)\n                 /\\  <-- मूल्य                \\\n         /\\     /  \\                           \\    /\\  <-- अवरोध\n        /  \\   /    \\                           \\  /  \\\n   ----/----\\-/------\\--- (20/50 MA)     --------\\/----\\------ (20/50 MA)\n  /          \\/ <-- टेवा (Support)                      \\  <-- मूल्य\n\n• जब सेयर मूल्य उकालो लागिरहेको मुभिङ एभरेज (जस्तै २० EMA वा ५० SMA) भन्दा माथि रहन्छ, तब बजार बुलिस हुन्छ र मूल्य घटेर त्यो रेखा नजिक आउँदा खरिदकर्ताले टेवा (Dynamic Support) दिन्छन्।\n• जब मूल्य ओरालो लागिरहेको मुभिङ एभरेजभन्दा तल रहन्छ, तब बजार बेयरिस हुन्छ र मूल्य माथि जाँदा त्यो रेखाले अवरोध (Resistance) को काम गर्छ।\n• प्रचलित अवधिहरू: २०-दिने MA ले छोटो अवधिको गति, ५०-दिने MA ले मध्यम अवधिको ट्रेन्ड, र २००-दिने MA ले दीर्घकालीन मुख्य ट्रेन्ड देखाउँछ।"
         },
         example: {
-          en: "In choppy sideways markets, moving averages can cross frequently—combine them with price zones.",
-          ne: "साइडवेज बजारमा मुभिङ एभरेज बारम्बार काटिन सक्छ—त्यसैले मूल्य जोनसँगै मिलाएर हेर्नुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "How do moving averages help chart readers?",
-            ne: "मुभिङ एभरेजले चार्ट हेर्न कसरी मद्दत गर्छ?"
-          },
-          options: [
-            "They smooth price noise to show trend direction",
-            "They calculate WACC automatically",
-            "They replace stop-loss"
-          ],
-          answer: 0,
-          explain: {
-            en: "Moving averages smooth fluctuations to clarify trend direction.",
-            ne: "मुभिङ एभरेजले उतारचढाव सहज बनाएर ट्रेन्डको दिशा देखाउँछ।"
-          }
+          en: "Suppose a stock is in a strong uptrend and its 20-day Moving Average sits at Rs. 610 while the price is Rs. 645. Even if the stock drops Rs. 15–20 for two days on minor profit-booking, as long as it bounces back from the Rs. 610 Moving Average line, you know the main uptrend is still intact and there is no need to panic-sell.",
+          ne: "मानौँ कुनै सेयर बलियो अपट्रेन्डमा छ र यसको मूल्य रु. ६४५ हुँदा २०-दिने मुभिङ एभरेज रेखा रु. ६१० मा छ। यदि सामान्य नाफा बुक (Profit booking) का कारण दुई दिन मूल्य रु. १५-२० घटेर रु. ६१० नजिक आयो र त्यहाँबाट फेरि माथि फर्कियो भने मुख्य अपट्रेन्ड अझै सुरक्षित छ भन्ने बुझिन्छ—यसले सानो गिरावटमा आत्तिएर सेयर बेच्ने गल्तीबाट जोगाउँछ।"
         }
       },
       {
         title: { en: "RSI Momentum Basics", ne: "RSI मोमेन्टम बेसिक्स" },
+        visualDiagram: `100 ----------------------------------------
+ 70 --------[OVERBOUGHT ZONE]--------  /\\   <-- Fast Rally
+ 50 --------[CENTERLINE 50]---------- /--\\--
+ 30 --------[OVERSOLD ZONE]----------/----\\-  \\_/ <-- Bounce Zone
+  0 ----------------------------------------`,
         body: {
-          en: "RSI tracks recent gain vs. loss momentum. Overbought/oversold readings show momentum extremes, not automatic reversal buttons.",
-          ne: "RSI ले हालको बढाइ र घटाइको गति नाप्छ। उच्च वा न्यून स्तरले गतिको अवस्था देखाउँछ, तुरुन्तै उल्टिने ग्यारेन्टी दिँदैन।"
+          en: "RSI (Relative Strength Index) is a momentum oscillator plotted below the price chart that moves on a fixed scale from 0 to 100 (most commonly calculated over 14 periods). It measures the speed and strength of recent price gains compared to recent losses:\n\n100 ----------------------------------------\n 70 --------[OVERBOUGHT ZONE]--------  /\\   <-- Fast Rally\n 50 --------[CENTERLINE 50]---------- /--\\--\n 30 --------[OVERSOLD ZONE]----------/----\\-  \\_/ <-- Bounce Zone\n  0 ----------------------------------------\n\n• Above 70 (Overbought Zone): Means buyers have pushed the price up very fast. The stock has strong momentum, though it may pause or pull back soon.\n• Below 30 (Oversold Zone): Means sellers have pushed the price down aggressively, and selling pressure may soon get exhausted.\n• Centerline 50: Acts as a momentum divider—staying above 50 favors bullish momentum, while staying below 50 favors bearish momentum.\nCrucial warning for beginners: RSI hitting 70 is NOT an automatic 'Sell' button, and hitting 30 is NOT an automatic 'Buy' button. Always combine RSI with support/resistance and trend structure.",
+          ne: "RSI (Relative Strength Index) भनेको मूल्य चार्टको तलपट्टि ० देखि १०० को स्केलमा चल्ने मोमेन्टम सूचक (Indicator) हो (सामान्यतया १४ दिनको अवधिमा गणना गरिन्छ)। यसले हालको मूल्य बढाइ र घटाइको गति तथा शक्ति मापन गर्छ:\n\n100 ----------------------------------------\n 70 --------[OVERBOUGHT जोन]---------  /\\   <-- तीव्र बढाइ\n 50 --------[मध्यरेखा 50]------------ /--\\--\n 30 --------[OVERSOLD जोन]-----------/----\\-  \\_/ <-- फर्कने सम्भावना\n  0 ----------------------------------------\n\n• ७० भन्दा माथि (Overbought जोन): खरिदकर्ताले मूल्य निकै तीव्र गतिमा माथि पुर्‍याएका छन् भन्ने बुझिन्छ; यहाँ गति बलियो भए पनि छिट्टै अलिकति विश्राम वा करेक्सन आउन सक्छ।\n• ३० भन्दा तल (Oversold जोन): बिक्रेताले मूल्य निकै तल झारेका छन् र अब बिक्री चाप कमजोर हुन सक्छ भन्ने संकेत दिन्छ।\n• ५० को मध्यरेखा: RSI ५० भन्दा माथि रहनु बुलिस गतिको संकेत हो भने ५० भन्दा तल रहनु बेयरिस गतिको संकेत हो।\nनयाँ सिकारुलाई चेतावनी: RSI ७० पुग्ने बित्तिकै तुरुन्तै बेच्नैपर्छ वा ३० पुग्ने बित्तिकै आँखा चिम्लेर किन्नैपर्छ भन्ने हुँदैन। RSI लाई सधैँ सपोर्ट/रेसिस्टेन्स र ट्रेन्डसँग मिलाएर हेर्नुहोस्।"
         },
         example: {
-          en: "In a strong uptrend, RSI can stay elevated longer than beginners expect.",
-          ne: "बलियो अपट्रेन्डमा RSI सुरुवाती सिकारुले सोचेभन्दा लामो समय माथिल्लो स्तरमै रहन सक्छ।"
-        },
-        quiz: {
-          q: {
-            en: "How should RSI be used in chart analysis?",
-            ne: "चार्ट विश्लेषणमा RSI लाई कसरी प्रयोग गर्नुपर्छ?"
-          },
-          options: [
-            "As a momentum tool alongside price action",
-            "As the sole reason to ignore risk",
-            "To predict dividend dates"
-          ],
-          answer: 0,
-          explain: {
-            en: "RSI works best alongside price structure and risk rules.",
-            ne: "RSI लाई मूल्य संरचना र जोखिम नियमसँगै राखेर हेर्दा उपयुक्त हुन्छ।"
-          }
+          en: "Suppose a stock has been falling for weeks and its RSI drops to 26 (oversold) right as the price touches a strong historical support zone at Rs. 450, followed by a green reversal candle. Here, oversold RSI + major support gives a high-probability bounce setup—much safer than buying solely because RSI hit 29 in a crashing downtrend.",
+          ne: "मानौँ कुनै सेयर हप्तौँदेखि घट्दै आएर रु. ४५० को बलियो पुरानो सपोर्ट जोनमा आइपुग्यो र ठीक त्यही बेला RSI पनि २६ (Oversold) मा झरेर हरियो रिभर्सल क्यान्डल बन्यो। यहाँ बलियो सपोर्ट र न्यून RSI को संयोजनले मूल्य फर्कने राम्रो सम्भावना देखाउँछ—तर डाउनट्रेन्डमा झरिरहेको बेला RSI २९ पुग्यो भन्दैमा सपोर्ट नहेरी किन्नु जोखिमपूर्ण हुन्छ।"
         }
       },
       {
         title: { en: "Planning Entry, Target & Stop-Loss", ne: "प्रवेश, लक्ष्य र स्टप-लस योजना" },
+        visualDiagram: `Rs. 560  =============[RESISTANCE ZONE]=============
+Rs. 545  -------------[TARGET PRICE (+Rs. 45)]-------  <-- Reward (3x)
+                          ^
+                          |
+Rs. 500  -------------[ENTRY PRICE]------------------
+Rs. 490  =============[SUPPORT ZONE]================
+Rs. 485  -------------[STOP-LOSS (-Rs. 15)]----------  <-- Risk (1x)`,
         body: {
-          en: "Never enter a chart setup without knowing where you are wrong (stop-loss) and where your logical target zone sits.",
-          ne: "आफ्नो विश्लेषण कहाँ गलत हुन्छ (स्टप-लस) र तार्किक लक्ष्य कहाँ छ भन्ने नबुझी चार्ट सेटअपमा नपस्नुहोस्।"
+          en: "Professional traders never click 'Buy' on impulse; before entering any trade, they define three exact numbers on the chart:\n\nRs. 560  =============[RESISTANCE ZONE]=============\nRs. 545  -------------[TARGET PRICE (+Rs. 45)]-------  <-- Reward (3x)\n                          ^\n                          |\nRs. 500  -------------[ENTRY PRICE]------------------\nRs. 490  =============[SUPPORT ZONE]================\nRs. 485  -------------[STOP-LOSS (-Rs. 15)]----------  <-- Risk (1x)\n\n1. Entry Price: The logical zone where your setup triggers (such as a bounce off support or a confirmed volume breakout), rather than chasing a stock mid-air.\n2. Stop-Loss (SL): The exact price level that proves your analysis was wrong. If the price drops below your stop-loss, you exit immediately with a small, controlled loss.\n3. Target Price: A realistic resistance zone where you plan to book profits.\nAlways check your Risk-to-Reward Ratio (R:R) before buying—ideally aiming for at least 1:2, meaning if you risk Rs. 20 per share on your stop-loss, your potential target profit should be at least Rs. 40 per share.",
+          ne: "व्यावसायिक कारोबारीले कहिल्यै हतारमा 'Buy' थिच्दैनन्; कुनै पनि कारोबारमा पस्नुअघि उनीहरूले चार्टमा तीनवटा स्पष्ट स्तर तय गर्छन्:\n\nRs. 560  =============[रेसिस्टेन्स जोन]==============\nRs. 545  -------------[लक्ष्य मूल्य (+Rs. 45)]--------  <-- प्रतिफल (3x)\n                          ^\n                          |\nRs. 500  -------------[प्रवेश मूल्य (Entry)]---------\nRs. 490  =============[सपोर्ट जोन]===================\nRs. 485  -------------[स्टप-लस (-Rs. 15)]-----------  <-- जोखिम (1x)\n\n१. प्रवेश मूल्य (Entry Price): हावामा उडिरहेको मूल्यको पछि दौडिनुको सट्टा सपोर्टबाट फर्किएको वा भोल्युमसहित ब्रेकआउट भएको तार्किक स्थान।\n२. स्टप-लस (Stop-Loss - SL): तपाईंको विश्लेषण गलत साबित हुने बिन्दु। यदि मूल्य स्टप-लसभन्दा तल झर्‍यो भने सानो र नियन्त्रित घाटा स्वीकारेर तुरुन्तै बाहिरिने बिन्दु।\n३. लक्ष्य मूल्य (Target Price): माथिल्लो रेसिस्टेन्स जोन जहाँ पुगेपछि नाफा बुक गर्ने योजना बनाइन्छ।\nकिन्नुअघि सधैँ जोखिम र प्रतिफलको अनुपात (Risk-to-Reward Ratio) हेर्नुहोस्—कम्तीमा १:२ राख्नु राम्रो हुन्छ, अर्थात् प्रतिसेयर रु. २० घाटाको जोखिम लिँदा नाफाको लक्ष्य कम्तीमा रु. ४० हुनुपर्छ।"
         },
         example: {
-          en: "Switch to the 'Trend' tab on the Home chart to visualize directional slope cleanly.",
-          ne: "होमपेजको चार्टमा 'Trend' ट्याब थिचेर ट्रेन्डको ढाल सफासँग हेर्न सक्नुहुन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What should be decided before entering a technical trade?",
-            ne: "टेक्निकल कारोबारमा पस्नुअघि के तय गर्नुपर्छ?"
-          },
-          options: [
-            "Invalidation / stop-loss level and position risk",
-            "Nothing—decide after price drops",
-            "Maximum emotional urge"
-          ],
-          answer: 0,
-          explain: {
-            en: "Pre-planned stop-loss and risk sizing keep downside controlled.",
-            ne: "पहिले नै तय गरिएको स्टप-लस र जोखिमले सम्भावित घाटालाई नियन्त्रणमा राख्छ।"
-          }
+          en: "Suppose a stock has strong support at Rs. 490 and resistance at Rs. 560. You buy at Rs. 500 (Entry), place your Stop-Loss just below support at Rs. 485 (risking Rs. 15 per share), and set your Target near resistance at Rs. 545 (aiming for Rs. 45 profit per share). Here your Risk-to-Reward is 1:3—even if you are right only half the time, you remain profitable over time.",
+          ne: "मानौँ कुनै सेयरको बलियो सपोर्ट रु. ४९० मा र रेसिस्टेन्स रु. ५६० मा छ। तपाईंले रु. ५०० मा किन्नुभयो (Entry), सपोर्टभन्दा अलिकति तल रु. ४८५ मा स्टप-लस राख्नुभयो (प्रतिसेयर रु. १५ जोखिम), र रेसिस्टेन्स नजिक रु. ५४५ को लक्ष्य (प्रतिसेयर रु. ४५ नाफा) तोक्नुभयो। यहाँ जोखिम-प्रतिफल अनुपात १:३ छ—यस्तो अनुशासन अपनाउँदा आधा कारोबार गलत भए पनि समग्रमा नाफामै रहन सकिन्छ।"
         }
       }
     ]
@@ -687,745 +412,91 @@ const COURSES = [
     lessons: [
       {
         title: { en: "Reading Green & Red Candles Clearly", ne: "हरियो र रातो क्यान्डल स्पष्ट चिन्ने तरिका" },
+        visualDiagram: `GREEN (BULLISH) CANDLE          RED (BEARISH) CANDLE
+         |  <-- High                     |  <-- High
+       ┌───┐ <-- Close                 ┌───┐ <-- Open
+       │   │                           │   │
+       │ ▓ │ (Body)                    │ ░ │ (Body)
+       │   │                           │   │
+       └───┘ <-- Open                  └───┘ <-- Close
+         |  <-- Low                      |  <-- Low`,
         body: {
-          en: "A green (bullish) candle means the closing price ended above the opening price; a red (bearish) candle means it closed below the open.",
-          ne: "हरियो (बुलिस) क्यान्डलमा क्लोजिङ मूल्य ओपनिङभन्दा माथि बन्द हुन्छ; रातो (बेयरिस) क्यान्डलमा ओपनिङभन्दा तल बन्द हुन्छ।"
+          en: "Every single candlestick on a chart tells the complete story of the battle between buyers (Bulls) and sellers (Bears) during one time period (such as 1 day, 1 hour, or 15 minutes). Each candle uses four price points—Open, High, Low, and Close (OHLC)—to form a thick rectangular 'Body' and thin vertical 'Wicks':\n\nGREEN (BULLISH) CANDLE          RED (BEARISH) CANDLE\n         |  <-- High                     |  <-- High\n       ┌───┐ <-- Close                 ┌───┐ <-- Open\n       │   │                           │   │\n       │ ▓ │ (Body)                    │ ░ │ (Body)\n       │   │                           │   │\n       └───┘ <-- Open                  └───┘ <-- Close\n         |  <-- Low                      |  <-- Low\n\n• Green (Bullish) Candle: Forms when the Close price finishes HIGHER than the Open price. The bottom of the green body is the Open, and the top of the green body is the Close. A large, solid green body shows strong buyer dominance.\n• Red (Bearish) Candle: Forms when the Close price finishes LOWER than the Open price. The top of the red body is the Open, and the bottom of the red body is the Close. A large solid red body shows heavy selling pressure.",
+          ne: "चार्टमा देखिने प्रत्येक क्यान्डलस्टिकले निश्चित समय अवधि (जस्तै १ दिन, १ घण्टा वा १५ मिनेट) भित्र खरिदकर्ता (Bulls) र बिक्रेता (Bears) बीच भएको संघर्षको पूरा कथा भन्छ। प्रत्येक क्यान्डल चारवटा मूल्य—Open, High, Low र Close (OHLC) मिलेर बन्छ, जसमा बीचको मोटो भागलाई 'बडी' (Body) र माथि-तलका पातला धर्सालाई 'विक' (Wick) भनिन्छ:\n\nहरियो (BULLISH) क्यान्डल           रातो (BEARISH) क्यान्डल\n         |  <-- High                     |  <-- High\n       ┌───┐ <-- Close                 ┌───┐ <-- Open\n       │   │                           │   │\n       │ ▓ │ (बडी)                     │ ░ │ (बडी)\n       │   │                           │   │\n       └───┘ <-- Open                  └───┘ <-- Close\n         |  <-- Low                      |  <-- Low\n\n• हरियो (बुलिस) क्यान्डल: जब क्लोजिङ मूल्य ओपनिङ मूल्यभन्दा माथि बन्द हुन्छ, तब हरियो क्यान्डल बन्छ। हरियो बडीको तल्लो छेउ Open हो भने माथिल्लो छेउ Close हो। लामो र भरिएको हरियो बडीले खरिदकर्ताको बलियो पकड देखाउँछ।\n• रातो (बेयरिस) क्यान्डल: जब क्लोजिङ मूल्य ओपनिङ मूल्यभन्दा तल बन्द हुन्छ, तब रातो क्यान्डल बन्छ। रातो बडीको माथिल्लो छेउ Open हो भने तल्लो छेउ Close हो। लामो रातो बडीले बिक्री चाप हाबी भएको देखाउँछ।"
         },
         example: {
-          en: "Open 3,240 and Close 3,310 creates a green candle; Open 3,340 and Close 3,250 creates a red candle.",
-          ne: "ओपन ३,२४० र क्लोज ३,३१० भए हरियो क्यान्डल बन्छ; ओपन ३,३४० र क्लोज ३,२५० भए रातो क्यान्डल बन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What does a green candle body show?",
-            ne: "हरियो क्यान्डल बडीले के देखाउँछ?"
-          },
-          options: [
-            "Close ended higher than Open",
-            "Close ended lower than Open",
-            "Zero shares traded"
-          ],
-          answer: 0,
-          explain: {
-            en: "A green candle indicates the period closed above its opening price.",
-            ne: "हरियो क्यान्डलले ओपनिङ मूल्यभन्दा माथि क्लोज भएको देखाउँछ।"
-          }
+          en: "Suppose NEPSE opens at 2,700 at 11:00 AM, dips slightly to 2,690, climbs up to 2,765, and closes at 2,755 at 3:00 PM. Because the Close (2,755) is 55 points higher than the Open (2,700), the chart draws a strong green candle with a body from 2,700 to 2,755, an upper wick to 2,765, and a lower wick to 2,690.",
+          ne: "मानौँ नेप्से बिहान ११:०० बजे २,७०० मा खुल्यो (Open), दिनभरमा तल २,६९० सम्म झर्‍यो (Low), माथि २,७६५ सम्म पुग्यो (High) र दिउँसो ३:०० बजे २,७५५ मा बन्द भयो (Close)। क्लोजिङ मूल्य (२,७५५) ओपनिङ (२,७००) भन्दा ५५ अंक माथि भएकाले २,७०० देखि २,७५५ सम्मको हरियो बडी, माथि २,७६५ सम्मको विक र तल २,६९० सम्मको विक भएको बलियो हरियो क्यान्डल बन्छ।"
         }
       },
       {
         title: { en: "Wicks (Shadows) & Rejection", ne: "विक्स (छायाँ) र मूल्य अस्वीकृति" },
+        visualDiagram: `LOWER WICK REJECTION            UPPER WICK REJECTION
+  (Buyers Push Price Up)          (Sellers Push Price Down)
+       ┌───┐  <-- Small Body             |  <-- Long Upper Wick
+       └───┘                             |      (Price Rejected!)
+         |                               |
+         |  <-- Long Lower Wick        ┌───┐
+         |      (Support Found!)       └───┘  <-- Small Body`,
         body: {
-          en: "Thin lines above and below the body show the session high and low. Long wicks often show intra-period push and rejection.",
-          ne: "बडीभन्दा माथि र तलका पातला रेखाले उच्च र न्यून मूल्य देखाउँछन्। लामा विकले उक्त अवधिमा मूल्य धकेलिएर फर्किएको संकेत दिन्छन्।"
+          en: "While the body shows where price started and ended, the thin lines extending above and below the body—called Wicks or Shadows—reveal the hidden struggle during the session. The tip of the upper wick marks the highest price reached, and the bottom tip of the lower wick marks the lowest price reached:\n\nLOWER WICK REJECTION            UPPER WICK REJECTION\n  (Buyers Push Price Up)          (Sellers Push Price Down)\n       ┌───┐  <-- Small Body             |  <-- Long Upper Wick\n       └───┘                             |      (Price Rejected!)\n         |                               |\n         |  <-- Long Lower Wick        ┌───┐\n         |      (Support Found!)       └───┘  <-- Small Body\n\n• Long Lower Wick: Sellers pushed the price sharply downward during the day, but buyers stepped in aggressively and pushed the price all the way back up before the close—showing strong buying support at lower levels.\n• Long Upper Wick: Buyers pushed the price up early, but heavy sellers appeared at higher prices and forced it back down—showing supply and rejection at the top.",
+          ne: "बडीले मूल्य कहाँ खुल्यो र कहाँ बन्द भयो देखाउँछ भने बडीभन्दा माथि र तल निस्किएका पातला रेखालाई 'विक्स' (Wicks) वा 'छायाँ' (Shadows) भनिन्छ, जसले दिनभरको भित्री तानातान देखाउँछ:\n\nतल्लो विक अस्वीकृति               माथिल्लो विक अस्वीकृति\n (खरिदकर्ताले माथि तानेको)         (बिक्रेताले तल धकेलेको)\n       ┌───┐  <-- सानो बडी               |  <-- लामो माथिल्लो विक\n       └───┘                             |      (माथि अवरोध!)\n         |                               |\n         |  <-- लामो तल्लो विक        ┌───┐\n         |      (तल बलियो टेवा!)       └───┘  <-- सानो बडी\n\n• लामो तल्लो विक: दिनभरमा बिक्रेताले मूल्यलाई निकै तल झारेका थिए, तर तल्लो स्तरमा खरिदकर्ताले बलियो साथ दिएर क्लोज हुनुअघि नै मूल्यलाई माथि ताने—यसले तल्लो तहमा बलियो सपोर्ट रहेको देखाउँछ।\n• लामो माथिल्लो विक: सुरुमा खरिदकर्ताले मूल्य माथि लगे पनि माथिल्लो स्तरमा बिक्री चाप आएर मूल्यलाई तल धकेल्यो—यसले माथि अवरोध रहेको देखाउँछ।"
         },
         example: {
-          en: "A long lower wick near support shows sellers pushed down during the session, but buyers lifted price back up.",
-          ne: "सपोर्ट नजिक लामो तल्लो विक बनेमा बिक्रेताले तल झारे पनि खरिदकर्ताले मूल्य माथि तानेको देखिन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What do the upper and lower wicks show?",
-            ne: "माथिल्लो र तल्लो विकले के देखाउँछन्?"
-          },
-          options: [
-            "Highest and lowest prices reached during the period",
-            "Company profit margin",
-            "Brokerage fee"
-          ],
-          answer: 0,
-          explain: {
-            en: "Wicks mark the high and low extremes of that candle's timeframe.",
-            ne: "विकले त्यो अवधिको उच्च र न्यून मूल्य सीमा देखाउँछ।"
-          }
+          en: "Suppose a stock opens at Rs. 500, crashes down to Rs. 465 midday as weak holders panic, but smart buyers absorb all shares and push it back to close at Rs. 498. The resulting candle has a tiny body (500 to 498) and a huge lower wick down to 465—proving buyers strongly rejected prices below Rs. 470.",
+          ne: "मानौँ कुनै सेयर रु. ५०० मा खुल्यो, दिउँसो कमजोर लगानीकर्ता आत्तिएर बेच्दा रु. ४६५ सम्म झर्‍यो, तर चतुर खरिदकर्ताले सबै सेयर किनेर क्लोजिङसम्म मूल्यलाई फेरि रु. ४९८ मा पुर्‍याए। यहाँ सानो बडी (५०० देखि ४९८) र रु. ४६५ सम्म लामो तल्लो विक बन्छ—जसले खरिदकर्ताले रु. ४७० मुनिको मूल्यलाई अस्वीकार गरी माथि तानेको प्रमाणित गर्छ।"
         }
       },
       {
         title: { en: "Hammer & Shooting Star", ne: "ह्यामर र सुटिङ स्टार" },
+        visualDiagram: `HAMMER (Bullish Reversal)         SHOOTING STAR (Bearish Reversal)
+  Forms at Bottom / Support         Forms at Top / Resistance
+       ┌───┐  <-- Small Body                 |
+       └───┘                                 |  <-- Long Upper Wick
+         |                                   |      (2x-3x of body)
+         |    <-- Long Lower Wick          ┌───┐
+         |        (2x-3x of body)          └───┘  <-- Small Body`,
         body: {
-          en: "A hammer has a compact body with a long lower wick; a shooting star shows upper rejection after a push higher.",
-          ne: "ह्यामरमा सानो बडी र लामो तल्लो विक हुन्छ; सुटिङ स्टारले माथि गएपछि माथिल्लो तहबाट अस्वीकृति देखाउँछ।"
+          en: "Single-candle reversal patterns help spot potential turning points when they appear at key price levels:\n\nHAMMER (Bullish Reversal)         SHOOTING STAR (Bearish Reversal)\n  Forms at Bottom / Support         Forms at Top / Resistance\n       ┌───┐  <-- Small Body                 |\n       └───┘                                 |  <-- Long Upper Wick\n         |                                   |      (2x-3x of body)\n         |    <-- Long Lower Wick          ┌───┐\n         |        (2x-3x of body)          └───┘  <-- Small Body\n\n• Hammer (बुलिस रिभर्सल): Looks just like a hammer—it has a small body near the top of the candle, little to no upper wick, and a long lower wick (at least 2 to 3 times the size of the body). When a Hammer forms at the bottom of a downtrend or at a strong support zone, it signals that sellers tried to push lower, failed, and buyers are taking back control.\n• Shooting Star (बेयरिस रिभर्सल): Looks like an upside-down hammer—it has a small body near the bottom, little to no lower wick, and a long upper wick. When it appears after a strong rally or near resistance, it warns that buyers ran out of steam and sellers rejected higher prices.",
+          ne: "महत्त्वपूर्ण मूल्य स्तरमा बन्ने एकल रिभर्सल क्यान्डलहरूले बजार फर्कने सम्भावित मोड पहिचान गर्न मद्दत गर्छन्:\n\nह्यामर (Hammer - बुलिस)            सुटिङ स्टार (Shooting Star - बेयरिस)\n  पिँध / सपोर्ट नजिक बन्छ            टुप्पो / रेसिस्टेन्स नजिक बन्छ\n       ┌───┐  <-- सानो बडी                   |\n       └───┘                                 |  <-- लामो माथिल्लो विक\n         |                                   |      (बडीको २-३ गुणा)\n         |    <-- लामो तल्लो विक          ┌───┐\n         |        (बडीको २-३ गुणा)          └───┘  <-- सानो बडी\n\n• ह्यामर (Hammer - बुलिस रिभर्सल): यो ठ्याक्कै हतौडा जस्तो देखिन्छ—यसको माथिल्लो भागमा सानो बडी हुन्छ, माथिल्लो विक हुँदैन वा एकदमै सानो हुन्छ, र तल्लो विक बडीभन्दा कम्तीमा २-३ गुणा लामो हुन्छ। जब डाउनट्रेन्डको पिँधमा वा बलियो सपोर्ट जोनमा ह्यामर बन्छ, तब बिक्रेताको प्रयास असफल भई खरिदकर्ता फर्कन थालेको संकेत मिल्छ।\n• सुटिङ स्टार (Shooting Star - बेयरिस रिभर्सल): यो उल्टो हतौडा जस्तो देखिन्छ—तल्लो भागमा सानो बडी र माथिपट्टि लामो विक हुन्छ। लगातार बढेको बजारको टुप्पोमा वा रेसिस्टेन्स नजिक यो बनेमा खरिदकर्ता थाकेको र मूल्य तल झर्न सक्ने चेतावनी दिन्छ।"
         },
         example: {
-          en: "Click 'Candles' in the Tools practice section to inspect green/red candles and wicks side by side.",
-          ne: "Tools को प्राक्टिस सेक्सनमा गई हरियो/रातो क्यान्डल र विक सँगसँगै हेर्न सक्नुहुन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What is a key feature of a hammer candle?",
-            ne: "ह्यामर क्यान्डलको मुख्य विशेषता के हो?"
-          },
-          options: [
-            "Small body with a long lower wick",
-            "Only a flat straight line",
-            "No opening or closing price"
-          ],
-          answer: 0,
-          explain: {
-            en: "A hammer typically displays a small body and a noticeably longer lower wick.",
-            ne: "ह्यामरमा सानो बडी र तुलनात्मक रूपमा लामो तल्लो विक हुन्छ।"
-          }
+          en: "After falling for 6 straight days, NABIL touches its major support at Rs. 500 and forms a Hammer candle (Open Rs. 504, Low Rs. 488, Close Rs. 506). Waiting for the next day's candle to trade above Rs. 506 confirms the Hammer reversal and gives a clean entry with a stop-loss below Rs. 488.",
+          ne: "लगातार ६ दिन घटेपछि नबिल बैंक रु. ५०० को मुख्य सपोर्टमा आइपुग्यो र त्यहाँ ह्यामर क्यान्डल बन्यो (Open रु. ५०४, Low रु. ४८८, Close रु. ५०६)। भोलिपल्टको क्यान्डलले रु. ५०६ भन्दा माथि कारोबार गरेपछि ह्यामर रिभर्सल पुष्टि हुन्छ र रु. ४८८ मुनि स्टप-लस राखेर सुरक्षित प्रवेश गर्न सकिन्छ।"
         }
       },
       {
-        title: { en: "Bullish & Bearish Engulfing Clues", ne: "बुलिस र बेयरिस इन्गल्फिङ संकेत" },
+        title: { en: "Bullish & Bearish Engulfing Patterns", ne: "बुलिस र बेयरिस इन्गल्फिङ प्याटर्न" },
+        visualDiagram: `BULLISH ENGULFING                 BEARISH ENGULFING
+          ┌───┐  <-- Big Green               ┌───┐  <-- Big Red
+    ┌───┐ │ ▓ │      Engulfs           ┌───┐ │ ░ │      Engulfs
+    │ ░ │ │ ▓ │      Prior Red         │ ▓ │ │ ░ │      Prior Green
+    └───┘ │ ▓ │                        └───┘ │ ░ │
+          └───┘                              └───┘
+    Day 1  Day 2                       Day 1  Day 2`,
         body: {
-          en: "When a strong candle's body engulfs the prior opposite candle's body, it shows a notable shift in short-term momentum.",
-          ne: "बलियो क्यान्डलको बडीले अघिल्लो विपरीत क्यान्डलको बडीलाई ढाक्दा छोटो अवधिको गतिमा परिवर्तन देखिन सक्छ।"
+          en: "Engulfing patterns are powerful two-candle reversal signals where the second candle's body completely swallows (engulfs) the previous candle's body:\n\nBULLISH ENGULFING                 BEARISH ENGULFING\n          ┌───┐  <-- Big Green               ┌───┐  <-- Big Red\n    ┌───┐ │ ▓ │      Engulfs           ┌───┐ │ ░ │      Engulfs\n    │ ░ │ │ ▓ │      Prior Red         │ ▓ │ │ ░ │      Prior Green\n    └───┘ │ ▓ │                        └───┘ │ ░ │\n          └───┘                              └───┘\n    Day 1  Day 2                       Day 1  Day 2\n\n• Bullish Engulfing: Occurs after a decline. Day 1 is a small red candle showing lingering selling pressure. Day 2 opens at or below Day 1's close and surges upward to close well above Day 1's open—forming a large green body that completely covers the prior red body.\n• Bearish Engulfing: Occurs after an uptrend. Day 1 is a small green candle, followed on Day 2 by a large red candle whose body completely engulfs Day 1's green body, signaling strong seller takeover.",
+          ne: "इन्गल्फिङ (Engulfing) दुईवटा क्यान्डल मिलेर बन्ने शक्तिशाली रिभर्सल प्याटर्न हो, जसमा दोस्रो क्यान्डलको बडीले अघिल्लो क्यान्डलको बडीलाई पूरै ढाक्छ (निल्छ):\n\nबुलिस इन्गल्फिङ                   बेयरिस इन्गल्फिङ\n          ┌───┐  <-- ठूलो हरियो             ┌───┐  <-- ठूलो रातो\n    ┌───┐ │ ▓ │      अघिल्लो रातो      ┌───┐ │ ░ │      अघिल्लो हरियो\n    │ ░ │ │ ▓ │      बडीलाई ढाक्छ     │ ▓ │ │ ░ │      बडीलाई ढाक्छ\n    └───┘ │ ▓ │                        └───┘ │ ░ │\n          └───┘                              └───┘\n    दिन १  दिन २                       दिन १  दिन २\n\n• बुलिस इन्गल्फिङ (Bullish Engulfing): बजार घटिरहेको बेला सपोर्ट नजिक बन्छ। पहिलो दिन सानो रातो क्यान्डल बन्छ, तर दोस्रो दिन ठूलो हरियो क्यान्डल बनेर अघिल्लो रातो बडीलाई तलदेखि माथिसम्म पूरै ढाकिदिन्छ। यसले बिक्रेतामाथि खरिदकर्ता पूर्ण रूपमा हाबी भएको देखाउँछ।\n• बेयरिस इन्गल्फिङ (Bearish Engulfing): बजार बढिरहेको बेला रेसिस्टेन्स नजिक बन्छ। पहिलो दिन सानो हरियो क्यान्डल बन्छ र दोस्रो दिन ठूलो रातो क्यान्डल बनेर अघिल्लो हरियो बडीलाई पूरै ढाक्छ, जसले बिक्री चाप सुरु भएको संकेत गर्छ।"
         },
         example: {
-          en: "Always look at the next candle for confirmation rather than acting on a single bar alone.",
-          ne: "एउटै क्यान्डलका भरमा नहिँडी अर्को क्यान्डलबाट पनि पुष्टि हेर्नुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "Why check the following candle after a pattern forms?",
-            ne: "प्याटर्न बनेपछि अर्को क्यान्डल किन हेर्नुपर्छ?"
-          },
-          options: [
-            "To confirm follow-through and reduce false signals",
-            "Because candles never repeat",
-            "To skip stop-loss"
-          ],
-          answer: 0,
-          explain: {
-            en: "Follow-through helps confirm whether momentum actually continues.",
-            ne: "अर्को क्यान्डलले गति साँच्चै अघि बढेको हो कि होइन भन्ने पुष्टि गर्न सघाउँछ।"
-          }
+          en: "Suppose on Sunday a stock forms a small red candle from Rs. 320 down to Rs. 312. On Monday, strong buying enters: it opens at Rs. 311 and rallies all the way to close at Rs. 330. Because Monday's green body (311 to 330) completely engulfs Sunday's red body (320 to 312)—especially with high volume—it signals a strong bullish reversal.",
+          ne: "मानौँ आइतबार कुनै सेयर रु. ३२० बाट घटेर रु. ३१२ मा बन्द भई सानो रातो क्यान्डल बन्यो। सोमबार बलियो खरिद माग आएर रु. ३११ मा खुल्यो र दिनभर बढेर रु. ३३० मा बन्द भयो। सोमबारको हरियो बडी (३११ देखि ३३०) ले आइतबारको रातो बडी (३२० देखि ३१२) लाई पूरै ढाकेको हुनाले (र भोल्युम पनि बढेको छ भने) यसले बलियो बुलिस रिभर्सलको संकेत गर्छ।"
         }
       },
       {
-        title: { en: "Never Trade Candles in Isolation", ne: "क्यान्डललाई एक्लै हेरेर मात्र निर्णय नगर्ने" },
+        title: { en: "Why Context & Confirmation Matter Most", ne: "सन्दर्भ (Context) र पुष्टीकरण किन सबैभन्दा महत्त्वपूर्ण छ?" },
+        visualDiagram: `\\                                     ┌───┐ <-- 3. Confirmation Green
+ \\     ┌───┐ <-- 1. Hammer Pattern    │ ▓ │    (Closes Above Hammer)
+  \\    └───┘                          └───┘
+   \\     |
+====\\====|================================= <-- 2. Strong Support Zone`,
         body: {
-          en: "A candle pattern is a clue, not a crystal ball. Its value increases when aligned with trend direction, support/resistance, and risk rules.",
-          ne: "क्यान्डल प्याटर्न एउटा संकेत मात्र हो। ट्रेन्ड, सपोर्ट/रेजिस्टन्स र जोखिम नियमसँग मिलेमा यसको महत्व अझ बढ्छ।"
+          en: "The biggest mistake beginners make with candlesticks is memorizing patterns like Hammer or Engulfing and trading them anywhere on the chart. A candlestick pattern is meaningless without 'Context' (location on the chart) and 'Confirmation':\n\n\\                                     ┌───┐ <-- 3. Confirmation Green\n \\     ┌───┐ <-- 1. Hammer Pattern    │ ▓ │    (Closes Above Hammer)\n  \\    └───┘                          └───┘\n   \\     |\n====\\====|================================= <-- 2. Strong Support Zone\n\n1. Location / Context: A Bullish Hammer or Bullish Engulfing only matters when it forms at a meaningful support zone, trendline, or moving average—not floating randomly in the middle of nowhere. Similarly, a Shooting Star only matters near a strong resistance zone.\n2. Confirmation: Never jump in before the current candle closes—a candle that looks like a Hammer at 1:00 PM can turn into a long red candle by 3:00 PM! Even after it closes, wait for the next candle to confirm direction (e.g., trading above the Hammer's high) alongside healthy volume.",
+          ne: "क्यान्डलस्टिक सिक्दा नयाँ लगानीकर्ताले गर्ने सबैभन्दा ठूलो गल्ती भनेको ह्यामर वा इन्गल्फिङको आकार घोक्ने र चार्टको जुनसुकै ठाउँमा देखे पनि किनिहाल्ने हो। 'सन्दर्भ' (Context - चार्टको कुन ठाउँमा बनेको छ) र 'पुष्टीकरण' (Confirmation) बिना कुनै पनि क्यान्डलस्टिक प्याटर्नको अर्थ हुँदैन:\n\n\\                                     ┌───┐ <-- ३. भोलिपल्ट हरियो पुष्टीकरण\n \\     ┌───┐ <-- १. ह्यामर प्याटर्न     │ ▓ │    (ह्यामरभन्दा माथि क्लोज)\n  \\    └───┘                          └───┘\n   \\     |\n====\\====|================================= <-- २. बलियो सपोर्ट जोन\n\n१. स्थान / सन्दर्भ: बुलिस ह्यामर वा बुलिस इन्गल्फिङ बलियो सपोर्ट जोन, ट्रेन्डलाइन वा मुभिङ एभरेजमा बन्दा मात्र काम गर्छ—बीच बाटोमा हावामा बन्दा होइन। त्यस्तै, सुटिङ स्टार माथिल्लो रेसिस्टेन्स जोनमा बन्दा मात्र प्रभावकारी हुन्छ।\n२. पुष्टीकरण (Confirmation): दिउँसो १:०० बजे ह्यामर जस्तो देखिएको क्यान्डल ३:०० बजे बजार बन्द हुँदासम्म लामो रातो क्यान्डल बन्न सक्छ! त्यसैले क्यान्डल पूरा बन्द हुन दिनुहोस्, र भोलिपल्टको क्यान्डलले त्यो दिशा पुष्टि गरेपछि (जस्तै ह्यामरको उच्च बिन्दु नाघेपछि) र भोल्युमले साथ दिएपछि मात्र कारोबार गर्नुहोस्।"
         },
         example: {
-          en: "A bullish candle inside a clear support zone carries stronger context than random mid-range noise.",
-          ne: "जथाभावी बीचमा बन्नेभन्दा स्पष्ट सपोर्ट जोनभित्र बन्ने बुलिस क्यान्डलको सन्दर्भ बलियो हुन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What makes a candlestick signal stronger?",
-            ne: "क्यान्डलस्टिक संकेतलाई केले अझ बलियो बनाउँछ?"
-          },
-          options: [
-            "Alignment with key levels, trend, and risk management",
-            "Trading without a plan",
-            "Ignoring price levels"
-          ],
-          answer: 0,
-          explain: {
-            en: "Combining candlesticks with key levels, trend, and risk control improves context.",
-            ne: "मुख्य तह, ट्रेन्ड र जोखिम नियन्त्रणसँग मिलाउँदा क्यान्डल संकेत बढी अर्थपूर्ण हुन्छ।"
-          }
-        }
-      }
-    ]
-  },
-  {
-    id: "support-resistance",
-    num: "06",
-    title: { en: "Support & Resistance", ne: "सपोर्ट एण्ड रेजिस्टन्स" },
-    desc: {
-      en: "Spot demand floors, supply ceilings, role reversal, breakouts, and pullbacks.",
-      ne: "डिमान्ड फ्लोर, सप्लाई सिलिङ, भूमिका परिवर्तन, ब्रेकआउट र पुलब्याक चिन्नुहोस्।"
-    },
-    lessonsCount: 5,
-    level: { en: "Beginner", ne: "सुरुवाती" },
-    visualCue: {
-      en: "Resistance (Supply Ceiling) ↑ · Support (Demand Floor) ↓",
-      ne: "रेजिस्टन्स (सप्लाई तह) ↑ · सपोर्ट (डिमान्ड तह) ↓"
-    },
-    lessons: [
-      {
-        title: { en: "Support as a Demand Zone", ne: "डिमान्ड जोनका रूपमा सपोर्ट" },
-        body: {
-          en: "Support is an area where buyers have previously stepped in to halt declines. View it as a zone rather than a single exact rupee.",
-          ne: "सपोर्ट भनेको विगतमा मूल्य घट्न नदिई खरिदकर्ता सक्रिय भएको क्षेत्र हो। यसलाई एउटै अंक मात्र नमानी क्षेत्र (zone) का रूपमा बुझ्नुहोस्।"
-        },
-        example: {
-          en: "If price bounces around 3,170–3,195 more than once, that band acts as a reference support zone.",
-          ne: "मूल्य ३,१७०–३,१९५ आसपास पटक-पटक थामिन्छ भने त्यो क्षेत्रलाई सपोर्ट जोन मान्न सकिन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "How is it best to view a support level on a chart?",
-            ne: "चार्टमा सपोर्ट तहलाई कसरी बुझ्नु सबैभन्दा उपयुक्त हुन्छ?"
-          },
-          options: [
-            "As a price zone where buying interest may appear",
-            "As a permanent government guarantee",
-            "As a dividend payment"
-          ],
-          answer: 0,
-          explain: {
-            en: "Price reactions typically cluster around a zone rather than one exact decimal.",
-            ne: "मूल्यको प्रतिक्रिया प्रायः एउटै बिन्दुमा नभई एउटा क्षेत्र (zone) मा देखिन्छ।"
-          }
-        }
-      },
-      {
-        title: { en: "Resistance as a Supply Zone", ne: "सप्लाई जोनका रूपमा रेजिस्टन्स" },
-        body: {
-          en: "Resistance is an area where sellers or profit-takers often appear, slowing or reversing upward moves.",
-          ne: "रेजिस्टन्स भनेको बिक्रेता वा नाफा सुरक्षित गर्नेहरू सक्रिय हुने क्षेत्र हो, जहाँबाट माथिको चाल रोकिन वा फर्किन सक्छ।"
-        },
-        example: {
-          en: "Previous swing highs often create resistance until buyers absorb overhead selling.",
-          ne: "अघिल्ला उच्च तहहरूले खरिदकर्ताले बिक्री चाप नपच्दासम्म रेजिस्टन्सको काम गर्छन्।"
-        },
-        quiz: {
-          q: {
-            en: "What often happens near a resistance zone?",
-            ne: "रेजिस्टन्स जोननजिक सामान्यतया के हुन सक्छ?"
-          },
-          options: [
-            "Selling pressure or profit-taking may slow upward movement",
-            "Price stops moving forever",
-            "Broker fees disappear"
-          ],
-          answer: 0,
-          explain: {
-            en: "Resistance zones frequently attract sellers or profit booking.",
-            ne: "रेजिस्टन्स क्षेत्रमा बिक्री चाप वा नाफा बुकिङ आउन सक्छ।"
-          }
-        }
-      },
-      {
-        title: { en: "Polarity: Support & Resistance Flipping", ne: "पोलारिटी: सपोर्ट र रेजिस्टन्सको भूमिका परिवर्तन" },
-        body: {
-          en: "When resistance is clearly broken, it can act as support on a pullback; when support breaks, it can act as resistance.",
-          ne: "रेजिस्टन्स स्पष्ट रूपमा नाघिएपछि पुलब्याकमा त्यो सपोर्ट बन्न सक्छ; सपोर्ट भाँचिएपछि रेजिस्टन्स बन्न सक्छ।"
-        },
-        example: {
-          en: "Click 'S&R' on the Home chart to see horizontal support and resistance reference lines.",
-          ne: "होमपेजको चार्टमा 'S&R' थिचेर सपोर्ट र रेजिस्टन्स रेखाहरू स्पष्ट हेर्न सक्नुहुन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What is polarity in chart levels?",
-            ne: "चार्ट तहमा पोलारिटी (polarity) भनेको के हो?"
-          },
-          options: [
-            "Resistance turning into support (or support into resistance)",
-            "Switching app language",
-            "Closing a bank account"
-          ],
-          answer: 0,
-          explain: {
-            en: "Broken levels can flip roles between support and resistance.",
-            ne: "नाघिएका वा भाँचिएका तहहरूले सपोर्ट र रेजिस्टन्सको भूमिका बदल्न सक्छन्।"
-          }
-        }
-      },
-      {
-        title: { en: "Breakouts vs. False Breakouts", ne: "ब्रेकआउट र फेक ब्रेकआउट" },
-        body: {
-          en: "A genuine breakout holds beyond the boundary, whereas a fakeout slips back inside and traps late chasers.",
-          ne: "साँचो ब्रेकआउट सीमाभन्दा माथि टिक्छ भने फेकआउट पुनः भित्रै फर्किन्छ र हतारमा पस्नेलाई जोखिममा पार्छ।"
-        },
-        example: {
-          en: "Avoid chasing a candle right at the top of a resistance zone without a clear plan.",
-          ne: "स्पष्ट योजनाबिना रेजिस्टन्सको ठ्याक्कै माथिल्लो बिन्दुमा हतारमा नपस्नुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "What characterizes a false breakout (fakeout)?",
-            ne: "फेक ब्रेकआउटको मुख्य लक्षण के हो?"
-          },
-          options: [
-            "Price briefly crosses a level and reverses back inside",
-            "Price never moves at all",
-            "Dividend is paid twice"
-          ],
-          answer: 0,
-          explain: {
-            en: "Fakeouts briefly pierce a level before moving back into the previous range.",
-            ne: "फेकआउटमा मूल्य छोटो समय तह नाघेर फेरि पुरानै दायरामा फर्किन्छ।"
-          }
-        }
-      },
-      {
-        title: { en: "Keeping Charts Clean", ne: "चार्टलाई सफा र स्पष्ट राख्ने तरिका" },
-        body: {
-          en: "Draw only major swing highs and lows. Too many lines clutter your chart and create confusion.",
-          ne: "मुख्य उच्च र न्यून तह मात्र कोर्नुहोस्। धेरै रेखा कोर्दा चार्ट अव्यवस्थित र अन्योलपूर्ण हुन्छ।"
-        },
-        example: {
-          en: "Two or three clear zones are far easier to read than ten overlapping lines.",
-          ne: "खप्टिएका दस वटा रेखाभन्दा दुई-तीन वटा स्पष्ट जोन हेर्न र बुझ्न धेरै सजिलो हुन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "Why avoid drawing dozens of minor lines on every chart?",
-            ne: "हरेक चार्टमा दर्जनौँ साना रेखा किन कोर्नु हुँदैन?"
-          },
-          options: [
-            "Excess clutter obscures major levels and causes confusion",
-            "Lines cost money per line",
-            "Charts stop loading"
-          ],
-          answer: 0,
-          explain: {
-            en: "Focusing on major zones keeps chart analysis clean and actionable.",
-            ne: "मुख्य जोनमा मात्र ध्यान दिँदा चार्ट सफा र बुझ्न सजिलो हुन्छ।"
-          }
-        }
-      }
-    ]
-  },
-  {
-    id: "risk-management",
-    num: "07",
-    title: { en: "Risk Management", ne: "रिस्क म्यानेजमेन्ट" },
-    desc: {
-      en: "Protect capital first with position sizing, stop-loss discipline, and risk-to-reward math.",
-      ne: "पोजिसन साइज, स्टप-लस अनुशासन र रिस्क-टु-रिवार्ड हिसाबबाट सुरुमै पुँजी जोगाउनुहोस्।"
-    },
-    lessonsCount: 5,
-    level: { en: "Advanced", ne: "उन्नत" },
-    visualCue: {
-      en: "Capital Preservation → Position Size → Stop-Loss → Risk/Reward",
-      ne: "पुँजी जोगाउने प्राथमिकता → पोजिसन साइज → स्टप-लस → रिस्क/रिवार्ड"
-    },
-    lessons: [
-      {
-        title: { en: "Capital Preservation Comes First", ne: "पुँजी जोगाउनु पहिलो प्राथमिकता" },
-        body: {
-          en: "Without capital, you cannot trade or invest. Deep losses require disproportionately larger gains just to recover.",
-          ne: "पुँजी नभए कारोबार वा लगानी सम्भव हुँदैन। गहिरो घाटा पूर्ति गर्न सुरुको प्रतिशतभन्दा धेरै बढी नाफा कमाउनुपर्छ।"
-        },
-        example: {
-          en: "A 20% loss needs a 25% gain to recover, while a 50% loss needs a 100% gain.",
-          ne: "२०% घाटा पूर्ति गर्न २५% नाफा चाहिन्छ भने ५०% घाटा पूर्ति गर्न १००% नाफा चाहिन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "Why is protecting capital critical in market education?",
-            ne: "बजारको सिकाइमा पुँजी जोगाउनु किन महत्वपूर्ण छ?"
-          },
-          options: [
-            "Large drawdowns are hard to recover from and end participation",
-            "Losses never happen in markets",
-            "Capital grows automatically without risk rules"
-          ],
-          answer: 0,
-          explain: {
-            en: "Preserving capital keeps you active and prevents severe recovery hurdles.",
-            ne: "पुँजी सुरक्षित राख्दा बजारमा टिकिरहन र ठूलो घाटाबाट बच्न सकिन्छ।"
-          }
-        }
-      },
-      {
-        title: { en: "Position Sizing by Risk", ne: "जोखिमका आधारमा पोजिसन साइज" },
-        body: {
-          en: "Choose share quantity based on how much capital you are willing to risk if the trade hits stop-loss—not on excitement.",
-          ne: "उत्साहका आधारमा होइन, स्टप-लस लागेमा कति रकम जोखिममा पर्न सक्छ भन्ने हिसाबले सेयर संख्या तय गर्नुहोस्।"
-        },
-        example: {
-          en: "If your risk budget for a trade is Rs. 2,000 and stop distance is Rs. 20 per share, size is around 100 shares.",
-          ne: "एउटा कारोबारमा रु. २,००० जोखिम सीमा छ र प्रतिकित्ता स्टप दूरी रु. २० छ भने करिब १०० कित्ता उपयुक्त हुन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What determines sensible position size?",
-            ne: "उचित पोजिसन साइज केले निर्धारण गर्छ?"
-          },
-          options: [
-            "Defined trade risk limit and distance to stop-loss",
-            "Social media hype",
-            "Guessing randomly"
-          ],
-          answer: 0,
-          explain: {
-            en: "Linking quantity to stop-loss distance keeps rupee risk predictable.",
-            ne: "स्टप-लस दूरीसँग कित्ता मिलाउँदा सम्भावित घाटा अनुमानयोग्य रहन्छ।"
-          }
-        }
-      },
-      {
-        title: { en: "Disciplined Stop-Loss Execution", ne: "अनुशासित स्टप-लस पालना" },
-        body: {
-          en: "A stop-loss only works if honored. Moving stop-loss further away to 'hope' price comes back often turns small losses into big ones.",
-          ne: "स्टप-लस तब मात्र काम लाग्छ जब त्यसलाई मानिन्छ। 'फर्किहाल्छ कि' भनेर स्टप-लस सार्दै जाँदा सानो घाटा ठूलो बन्न सक्छ।"
-        },
-        example: {
-          en: "Accepting a small planned loss is part of healthy market participation.",
-          ne: "पहिले नै तय गरिएको सानो घाटा स्वीकार्नु स्वस्थ कारोबारको एउटा पाटो हो।"
-        },
-        quiz: {
-          q: {
-            en: "What is a common mistake with stop-loss orders?",
-            ne: "स्टप-लस प्रयोग गर्दा हुने सामान्य गल्ती के हो?"
-          },
-          options: [
-            "Moving the stop-loss deeper out of hope instead of honoring the plan",
-            "Planning risk before entry",
-            "Keeping position size reasonable"
-          ],
-          answer: 0,
-          explain: {
-            en: "Widening stops after price moves against you increases downside risk.",
-            ne: "मूल्य प्रतिकूल जाँदा आशामा स्टप-लस अझ तल सार्दा जोखिम बढ्छ।"
-          }
-        }
-      },
-      {
-        title: { en: "Risk-to-Reward Thinking", ne: "रिस्क-टु-रिवार्ड सोच" },
-        body: {
-          en: "Before taking a setup, compare realistic reward potential to realistic risk so the math makes sense.",
-          ne: "कुनै सेटअप लिनुअघि सम्भावित लाभ र सम्भावित जोखिम तुलना गर्नुहोस् ताकि हिसाब सन्तुलित होस्।"
-        },
-        example: {
-          en: "Avoid setups where risk is large and potential reward is tiny.",
-          ne: "जोखिम धेरै र सम्भावित नाफा एकदमै थोरै हुने ठाउँमा नपस्नुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "What should you compare before entering a setup?",
-            ne: "सेटअपमा पस्नुअघि के तुलना गर्नुपर्छ?"
-          },
-          options: [
-            "Potential reward vs. potential risk",
-            "Broker color theme",
-            "Time of day only"
-          ],
-          answer: 0,
-          explain: {
-            en: "Comparing reward against risk helps evaluate whether a setup is worthwhile.",
-            ne: "जोखिमको तुलनामा सम्भावित लाभ कति छ भन्ने हेर्दा निर्णय स्पष्ट हुन्छ।"
-          }
-        }
-      },
-      {
-        title: { en: "Avoid All-In Concentration", ne: "सबै पुँजी एउटै ठाउँमा नखन्याउने" },
-        body: {
-          en: "Putting 100% of funds into a single position or borrowing beyond comfort exposes you to unnecessary stress.",
-          ne: "सबै रकम एउटै सेयरमा राख्दा वा क्षमताभन्दा बढी ऋण लिँदा अनावश्यक तनाव र जोखिम बढ्छ।"
-        },
-        example: {
-          en: "Keep sensible diversification and maintain your own financial comfort zone.",
-          ne: "उचित विविधीकरण राख्नुहोस् र आफ्नो वित्तीय सहजता नगुमाउनुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "Why is going 'all-in' on one idea risky?",
-            ne: "एउटै विचारमा 'अल-इन' हुनु किन जोखिमपूर्ण छ?"
-          },
-          options: [
-            "One unexpected move can heavily impact your entire capital",
-            "It always guarantees profit",
-            "It removes all market risk"
-          ],
-          answer: 0,
-          explain: {
-            en: "Over-concentration magnifies the impact of a single adverse outcome.",
-            ne: "एउटै ठाउँमा धेरै केन्द्रित हुँदा एउटै प्रतिकूल अवस्थाले पूरै पुँजीमा असर पार्न सक्छ।"
-          }
-        }
-      }
-    ]
-  },
-  {
-    id: "trading-psychology",
-    num: "08",
-    title: { en: "Trading Psychology", ne: "ट्रेडिङ साइकोलोजी" },
-    desc: {
-      en: "Control FOMO, revenge trading, impatience, and emotional bias with simple habits.",
-      ne: "सरल बानी र नियमबाट FOMO, रिभेन्ज ट्रेडिङ, अधैर्य र भावनात्मक त्रुटि नियन्त्रण गर्नुहोस्।"
-    },
-    lessonsCount: 5,
-    level: { en: "Beginner", ne: "सुरुवाती" },
-    visualCue: {
-      en: "Pause on Emotion → Check Rules → Journal & Review",
-      ne: "भावना आए रोकिनुहोस् → नियम जाँच्नुहोस् → जर्नल र समीक्षा गर्नुहोस्"
-    },
-    lessons: [
-      {
-        title: { en: "Handling FOMO on Green Rallies", ne: "हरियो उछालमा FOMO नियन्त्रण गर्ने तरिका" },
-        body: {
-          en: "When prices shoot up fast, FOMO makes people buy late without a stop-loss. Missing a move is normal; chasing late is optional.",
-          ne: "मूल्य तीव्र गतिमा बढ्दा FOMO ले मानिसलाई स्टप-लस बिना नै ढिलो किन्न बाध्य बनाउँछ। मौका छुट्नु सामान्य हो, ढिलो पछि लाग्नु बाध्यता होइन।"
-        },
-        example: {
-          en: "Take a 10-minute breath before acting when you feel urged to chase a spike.",
-          ne: "उछालको पछि लाग्न मन लागे १० मिनेट शान्त भई सोच्नुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "What is the healthiest way to handle FOMO?",
-            ne: "FOMO व्यवस्थापन गर्ने स्वस्थ तरिका के हो?"
-          },
-          options: [
-            "Stick to your plan and let late chasers chase",
-            "Buy immediately without checking risk",
-            "Increase size out of excitement"
-          ],
-          answer: 0,
-          explain: {
-            en: "Following your plan prevents impulsive late entries.",
-            ne: "आफ्नो योजनामा अडिग रहँदा हतारमा ढिलो पस्ने गल्ती जोगिन्छ।"
-          }
-        }
-      },
-      {
-        title: { en: "Preventing Revenge Trading After Losses", ne: "घाटापछि रिभेन्ज ट्रेडिङ रोक्ने तरिका" },
-        body: {
-          en: "Losses sting, but trying to win back money immediately out of anger often compounds errors.",
-          ne: "घाटा लाग्दा पीडा हुन्छ, तर रिस वा आवेगमा तुरुन्तै असुल्न खोज्दा गल्ती थपिने सम्भावना रहन्छ।"
-        },
-        example: {
-          en: "Set a personal rule to step away after a tough trade rather than forcing another one.",
-          ne: "कठिन कारोबारपछि तुरुन्तै अर्को जबरजस्ती नगरी केही समय टाढा रहने नियम बनाउनुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "What is revenge trading?",
-            ne: "रिभेन्ज ट्रेडिङ (Revenge Trading) भनेको के हो?"
-          },
-          options: [
-            "Overtrading emotionally to recover a loss quickly",
-            "Calculating WACC carefully",
-            "Reading quarterly reports"
-          ],
-          answer: 0,
-          explain: {
-            en: "Revenge trading is driven by frustration or anger after a loss.",
-            ne: "घाटापछिको रिस वा तनावले छिटो असुल्न गरिने आवेगपूर्ण कारोबार रिभेन्ज ट्रेडिङ हो।"
-          }
-        }
-      },
-      {
-        title: { en: "Patience When Nothing Fits", ne: "उपयुक्त मौका नहुँदा धैर्य राख्ने तरिका" },
-        body: {
-          en: "Not trading every day is completely fine. Waiting for clear conditions saves capital and mental energy.",
-          ne: "हरेक दिन कारोबार नगर्नु एकदमै ठिक हो। स्पष्ट अवस्था नआएसम्म पर्खिँदा पुँजी र मानसिक ऊर्जा जोगिन्छ।"
-        },
-        example: {
-          en: "Cash is also a valid position when setups are unclear.",
-          ne: "अवस्था अस्पष्ट हुँदा नगदमा बस्नु पनि एउटा सचेत निर्णय हो।"
-        },
-        quiz: {
-          q: {
-            en: "When is it smart to stay out of the market?",
-            ne: "बजारको कारोबारबाट बाहिर बस्नु कहिले समझदारी हुन्छ?"
-          },
-          options: [
-            "When your setup rules or risk limits are not met",
-            "Whenever you understand a lesson",
-            "After checking calculators"
-          ],
-          answer: 0,
-          explain: {
-            en: "Skipping low-quality setups protects both capital and discipline.",
-            ne: "कमजोर मौका छोड्दा पुँजी र अनुशासन दुवै जोगिन्छन्।"
-          }
-        }
-      },
-      {
-        title: { en: "Simple Trade & Learning Journal", ne: "सरल सिकाइ र ट्रेड जर्नल" },
-        body: {
-          en: "Write down why you entered, your risk plan, and how you felt. Reviewing notes turns experience into real improvement.",
-          ne: "किन पस्नुभयो, जोखिम योजना के थियो र कस्तो महसुस भयो भन्ने टिप्नुहोस्। नोट समीक्षा गर्दा वास्तविक सुधार देखिन्छ।"
-        },
-        example: {
-          en: "Even a simple notebook tracking lessons learned and mistakes avoided is valuable.",
-          ne: "सिकेका कुरा र जोगिएका गल्ती टिप्ने सानो कापी पनि निकै उपयोगी हुन्छ।"
-        },
-        quiz: {
-          q: {
-            en: "How does a simple journal help learners?",
-            ne: "सरल जर्नलले सिकारुलाई कसरी मद्दत गर्छ?"
-          },
-          options: [
-            "It highlights recurring habits and areas to improve",
-            "It predicts market news",
-            "It eliminates all losses"
-          ],
-          answer: 0,
-          explain: {
-            en: "Reviewing written notes makes patterns easier to spot objectively.",
-            ne: "लेखेका कुरा समीक्षा गर्दा दोहोरिने बानी र सुधार गर्नुपर्ने ठाउँ स्पष्ट देखिन्छन्।"
-          }
-        }
-      },
-      {
-        title: { en: "Long-Term Mindset Over Quick Hype", ne: "छिटो हल्लाभन्दा दीर्घकालीन सोच" },
-        body: {
-          en: "Sustainable growth comes from continuous learning, patience, and risk respect—not shortcuts.",
-          ne: "सर्टकटभन्दा निरन्तर सिकाइ, धैर्य र जोखिमप्रतिको सम्मानले दिगो प्रगति बनाउँछ।"
-        },
-        example: {
-          en: "Treat every lesson and practice calculation as building blocks for calmer decisions.",
-          ne: "हरेक पाठ र अभ्यास गणकलाई शान्त र व्यवस्थित निर्णयको जगका रूपमा लिनुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "What supports lasting progress in stock market learning?",
-            ne: "सेयर बजार सिकाइमा दीर्घकालीन प्रगति केले दिन्छ?"
-          },
-          options: [
-            "Continuous learning, patience, and risk discipline",
-            "Chasing every rumor",
-            "Ignoring risk"
-          ],
-          answer: 0,
-          explain: {
-            en: "Steady skill building and risk control support long-term consistency.",
-            ne: "निरन्तर सीप विकास र जोखिम नियन्त्रणले दीर्घकालीन स्थिरता दिन्छ।"
-          }
-        }
-      }
-    ]
-  },
-  {
-    id: "advanced-technical-analysis",
-    num: "09",
-    title: { en: "Advanced Technical Analysis", ne: "एडभान्स टेक्निकल एनालाइसिस" },
-    desc: {
-      en: "Combine higher-timeframe context, range compression, pullbacks, and a written checklist.",
-      ne: "ठूलो टाइमफ्रेम सन्दर्भ, दायरा संकुचन, पुलब्याक र लिखित चेकलिस्ट मिलाएर बुझ्नुहोस्।"
-    },
-    lessonsCount: 5,
-    level: { en: "Advanced", ne: "उन्नत" },
-    visualCue: {
-      en: "Higher Timeframe Context → Range / Pullback → Checklist Execution",
-      ne: "ठूलो टाइमफ्रेम सन्दर्भ → दायरा / पुलब्याक → चेकलिस्टअनुसार निर्णय"
-    },
-    lessons: [
-      {
-        title: { en: "Top-Down Timeframe Context", ne: "माथिल्लो टाइमफ्रेमबाट तलतिर सन्दर्भ हेर्ने तरिका" },
-        body: {
-          en: "Always orient yourself on a broader view first so you know if price is approaching major resistance or moving inside a trend.",
-          ne: "पहिले फराकिलो टाइमफ्रेम हेर्नुहोस् ताकि मूल्य मुख्य रेजिस्टन्स नजिक पुगेको छ कि ट्रेन्डमा छ भन्ने स्पष्ट होस्।"
-        },
-        example: {
-          en: "Buying right under a major overhead ceiling on a small chart often runs into quick supply.",
-          ne: "सानो चार्टमा मात्र हेरेर ठूलो रेजिस्टन्सको ठीक तल किन्दा छिट्टै बिक्री चाप पर्न सक्छ।"
-        },
-        quiz: {
-          q: {
-            en: "Why check broader chart context first?",
-            ne: "पहिले फराकिलो चार्ट सन्दर्भ किन हेर्ने?"
-          },
-          options: [
-            "To spot major zones and overall direction",
-            "To avoid checking risk",
-            "To change share face value"
-          ],
-          answer: 0,
-          explain: {
-            en: "Broader views highlight major supply/demand zones and trend bias.",
-            ne: "फराकिलो दृश्यले मुख्य माग/आपूर्ति क्षेत्र र ट्रेन्डको झुकाव स्पष्ट पार्छ।"
-          }
-        }
-      },
-      {
-        title: { en: "Range Compression & Expansion", ne: "दायरा संकुचन (Compression) र विस्तार" },
-        body: {
-          en: "When price tightens into a narrower range after a move, watch for directional expansion once a boundary gives way.",
-          ne: "कुनै चालपछि मूल्य साँघुरो दायरामा खुम्चिँदा सीमा नाघिएपछि विस्तार (expansion) आउन सक्छ।"
-        },
-        example: {
-          en: "Tighter candles near a boundary often signal balance building before the next move.",
-          ne: "सीमानजिक साना क्यान्डल बन्नु अर्को चालअघि सन्तुलन बनिरहेको संकेत हुन सक्छ।"
-        },
-        quiz: {
-          q: {
-            en: "What often happens after price tightens inside a narrow range?",
-            ne: "साँघुरो दायराभित्र मूल्य खुम्चिएपछि प्रायः के हुन्छ?"
-          },
-          options: [
-            "A directional expansion move once a side breaks",
-            "Trading stops permanently",
-            "Dividends double automatically"
-          ],
-          answer: 0,
-          explain: {
-            en: "Tight ranges often release energy once price breaks out or breaks down.",
-            ne: "साँघुरो दायराबाट मूल्य बाहिर निस्किएपछि गति देखिन सक्छ।"
-          }
-        }
-      },
-      {
-        title: { en: "Pullbacks vs. Catching Falling Knives", ne: "पुलब्याक र खस्दै गरेको मूल्य समात्ने जोखिम" },
-        body: {
-          en: "A healthy pullback shows orderly reaction near structure; a sharp breakdown without support is a falling knife.",
-          ne: "स्वस्थ पुलब्याकमा संरचनानजिक सम्हालिने संकेत देखिन्छ; सपोर्ट बिनाको तीव्र गिरावटमा हतारिनु जोखिमपूर्ण हुन्छ।"
-        },
-        example: {
-          en: "Wait for price to stop falling and show structure before considering entry.",
-          ne: "मूल्य खस्ने क्रम रोकिएर संरचना बनेपछि मात्र विचार गर्नुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "Why is 'catching a falling knife' risky?",
-            ne: "खस्दै गरेको मूल्यलाई हतारमा समात्न खोज्नु किन जोखिमपूर्ण छ?"
-          },
-          options: [
-            "Downward momentum can continue past expected levels",
-            "Price never falls fast",
-            "Fees are zero on falling trades"
-          ],
-          answer: 0,
-          explain: {
-            en: "Trying to catch sharp drops early often leads to catching further downside.",
-            ne: "तीव्र गिरावटमा हतारिँदा अझ तलको गिरावटमा फस्ने जोखिम हुन्छ।"
-          }
-        }
-      },
-      {
-        title: { en: "Reading Momentum Shifts Carefully", ne: "मोमेन्टम परिवर्तनलाई सावधानीपूर्वक बुझ्ने" },
-        body: {
-          en: "Slowing momentum or divergence can hint that a move is tiring, but price action must confirm before acting.",
-          ne: "गति सुस्त हुनु वा डाइभर्जेन्स देखिनु चाल थाकेको संकेत हुन सक्छ, तर निर्णयअघि मूल्य चालबाट पुष्टि हुनुपर्छ।"
-        },
-        example: {
-          en: "Treat momentum clues as extra awareness rather than an instant reversal guarantee.",
-          ne: "मोमेन्टम संकेतलाई तुरुन्तै उल्टिने ग्यारेन्टीभन्दा अतिरिक्त सचेतनाका रूपमा लिनुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "How should momentum slowdown signals be interpreted?",
-            ne: "मोमेन्टम सुस्त भएको संकेतलाई कसरी बुझ्नुपर्छ?"
-          },
-          options: [
-            "As potential context that still requires price confirmation",
-            "As guaranteed profit",
-            "As a reason to remove stop-loss"
-          ],
-          answer: 0,
-          explain: {
-            en: "Momentum signals need price confirmation to avoid premature counter-trend entries.",
-            ne: "हतारको विपरीत कारोबारबाट बच्न मूल्य चालको पुष्टि आवश्यक हुन्छ।"
-          }
-        }
-      },
-      {
-        title: { en: "Pre-Trade Written Checklist", ne: "कारोबारअघिको लिखित चेकलिस्ट" },
-        body: {
-          en: "Check four items before every decision: (1) Trend & key zone, (2) Catalyst/context, (3) Position size, (4) Stop-loss & risk.",
-          ne: "हरेक निर्णयअघि चार कुरा जाँच्नुहोस्: (१) ट्रेन्ड र मुख्य जोन, (२) सन्दर्भ, (३) पोजिसन साइज, (४) स्टप-लस र जोखिम।"
-        },
-        example: {
-          en: "If any of the four checklist items is missing, skip the trade and wait.",
-          ne: "चारमध्ये कुनै कुरा अपुग भए कारोबार नगरी पर्खनुहोस्।"
-        },
-        quiz: {
-          q: {
-            en: "What should you do if a trade fails your pre-trade checklist?",
-            ne: "कारोबारअघिको चेकलिस्ट पूरा नभए के गर्नुपर्छ?"
-          },
-          options: [
-            "Pass on the trade and wait for a cleaner setup",
-            "Force it anyway",
-            "Double your risk"
-          ],
-          answer: 0,
-          explain: {
-            en: "Skipping incomplete setups preserves discipline and capital.",
-            ne: "अधुरो सेटअप छोड्दा अनुशासन र पुँजी दुवै सुरक्षित रहन्छन्।"
-          }
+          en: "If a Hammer forms right at a well-tested Rs. 600 support zone with above-average volume, and the next day price pushes above the Hammer's high, you have Context + Pattern + Confirmation aligned. If the exact same Hammer appears in the middle of a choppy sideways range with tiny volume, skipping the trade protects your capital.",
+          ne: "यदि पहिले पनि पटक-पटक टेवा पाएको रु. ६०० को बलियो सपोर्ट जोनमा राम्रो भोल्युमसहित ह्यामर बन्यो र भोलिपल्ट मूल्य त्यो ह्यामरको उच्च बिन्दुभन्दा माथि गयो भने यहाँ सन्दर्भ + प्याटर्न + पुष्टीकरण तीनवटै मिल्छ। तर साइडवेज बजारको बीचमा एकदमै कम भोल्युममा उस्तै ह्यामर देखियो भने त्यहाँ कारोबार नगर्नु नै आफ्नो पुँजी जोगाउने बुद्धिमानी हो।"
         }
       }
     ]
